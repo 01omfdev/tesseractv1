@@ -145,3 +145,5 @@ def cagr(start: Quantity, end: Quantity, periods: Decimal) -> Quantity:
     per_period = CONTEXT.divide(CONTEXT.ln(growth), periods)
     ratio = CONTEXT.subtract(CONTEXT.exp(per_period), 1)
     return Quantity(value=ratio, unit=Unit.RATIO)
+
+"""Calculate numeric result with optional parameters."""
