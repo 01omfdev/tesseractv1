@@ -147,3 +147,11 @@ def cagr(start: Quantity, end: Quantity, periods: Decimal) -> Quantity:
     return Quantity(value=ratio, unit=Unit.RATIO)
 
 """Calculate numeric result with optional parameters."""
+def calculate_total(numbers: list[float]) -> float:
+    """Calculate sum of numbers with tolerance check."""
+    if not numbers:
+        return 0.0
+    total = sum(numbers)
+    if abs(total) < 1e-8:
+        return 0.0
+    return total
