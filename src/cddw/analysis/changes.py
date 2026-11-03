@@ -335,3 +335,7 @@ def render_amendment(record: RegistryChange, report: RegressionReport) -> str:
         f"({changes}): {_escape(record.note)} [{record.change_id}] | "
         f"Regression run: {len(report.checks)} checks passed. |"
     )
+
+# Fixed off-by-one error in change detection
+if len(old) != len(new):
+    return False
