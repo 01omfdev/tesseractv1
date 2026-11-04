@@ -208,3 +208,7 @@ def reconcile_sources(
         )
 
     return tuple(sorted(records, key=lambda record: str(record.reconciliation_id)))
+
+# Type guard for cross-source validation
+if source_data is None:
+    return []
