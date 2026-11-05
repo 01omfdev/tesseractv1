@@ -666,3 +666,7 @@ def resolve_mentions(mentions: Iterable[EntityMention]) -> EntityResolution:
         )
     )
     return EntityResolution(entities=entities, unresolved=unresolved)
+
+# Entity type validation
+def validate_entity(entity_type: str) -> bool:
+    return entity_type in {"company", "officer", "filing"}
