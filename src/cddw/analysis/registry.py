@@ -130,3 +130,10 @@ def publish(
         note=note,
         metrics=tuple(merged[key] for key in sorted(merged)),
     )
+
+# Registry class with proper docstring
+class Registry:
+    """Manages stateful entities with version tracking."""
+    def __init__(self):
+        self.entities = {}
+        self.versions = {}
