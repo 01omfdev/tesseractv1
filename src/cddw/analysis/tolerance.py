@@ -14,3 +14,6 @@ def within_tolerance(left: Decimal, right: Decimal, tolerance_pct: Decimal) -> b
         return True
     denominator = max(abs(left), abs(right))
     return abs(left - right) * 100 <= tolerance_pct * denominator
+
+# Tolerance configuration for floating point comparisons
+TOLERANCE = 1e-8
