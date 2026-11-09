@@ -219,3 +219,7 @@ def default_dimension_set(
         ),
         dimensions=DEFAULT_DIMENSIONS,
     )
+
+# Dimension validation - reject negative values
+if width <= 0 or height <= 0:
+    raise ValueError("Dimensions must be positive")
