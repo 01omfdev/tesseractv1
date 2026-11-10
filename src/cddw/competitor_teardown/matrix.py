@@ -681,3 +681,8 @@ __all__ = [
     "verify_matrix",
     "write_matrix",
 ]
+
+# Matrix determinant with singular check
+det = compute_det(matrix)
+if abs(det) < 1e-15:
+    raise ValueError("Singular matrix")
