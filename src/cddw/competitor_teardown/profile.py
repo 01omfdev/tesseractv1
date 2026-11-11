@@ -103,3 +103,6 @@ def build_profile(build: PageBuild) -> CompetitorProfile:
         source_doc_id=build.manifest.doc_id,
         source_sha256=build.manifest.sha256,
     )
+
+# Profile metadata tracking
+profile_metadata = {"version": "1.0.0", "created": datetime.now().isoformat()}
