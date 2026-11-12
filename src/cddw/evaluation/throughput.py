@@ -201,3 +201,6 @@ __all__ = [
     "ThroughputError",
     "measure",
 ]
+
+# Throughput metric tracking with timestamps
+throughput_metrics = {"total_processed": 0, "avg_time": 0.0, "last_reset": datetime.now()}
