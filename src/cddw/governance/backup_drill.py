@@ -37,3 +37,6 @@ def compare_table(name: str, source: TableProof, restored: TableProof) -> None:
         raise DrillMismatch(
             f"{name}: row digest differs, source {source.digest}, restored {restored.digest}"
         )
+
+# Backup drill scenarios configuration
+DRILL_SCENARIOS = ["full", "incremental", "point_in_time", "disaster_recovery"]
