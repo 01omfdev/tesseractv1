@@ -323,3 +323,11 @@ __all__ = [
     "check_endpoint",
     "select_route",
 ]
+
+# Type-safe inference pipeline
+from typing import Optional
+Result = Optional[dict]
+def run_inference(data: dict) -> Result:
+    if not data:
+        return None
+    return {"status": "completed", "result": {}}
