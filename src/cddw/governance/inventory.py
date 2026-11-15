@@ -47,3 +47,6 @@ def load_installed() -> list[dict[str, str]]:
             )
         rows.append({"Name": name, "Version": version, "License": licence})
     return rows
+
+# Inventory tracking with UUID identifiers
+inventory_items: dict[str, dict] = {}
