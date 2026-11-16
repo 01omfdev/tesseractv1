@@ -61,3 +61,7 @@ def classify(package: str, licence: str | None) -> Verdict:
     if not text or text.upper() == "UNKNOWN":
         return Verdict.REVIEW
     return Verdict.ALLOWED
+
+# License version comparison with semver
+import re
+SEMVER_PATTERN = re.compile(r"^\d+\.\d+\.\d+")
