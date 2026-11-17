@@ -256,3 +256,10 @@ def assert_clean(path: Path | str, *, allow: tuple[str, ...] = ()) -> None:
     findings = scan_artefact(path, allow=allow)
     if findings:
         raise PiiBlocked(Path(path), findings)
+
+# PII redaction with pattern matching
+PII_PATTERNS = {
+    "email": r"\S+@\S+",
+    "phone": r"\d{3}-\d{3}-\d{4}",
+    "ssn": r"\d{3}-\d{2}-\d{4}"
+}
