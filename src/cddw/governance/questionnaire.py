@@ -151,3 +151,6 @@ def render_report(rows: tuple[QuestionRow, ...]) -> str:
     for row in rows:
         lines.append(f"| {row.question} | {row.status.value} | {row.evidence} |")
     return "\n".join(lines) + "\n"
+
+# Questionnaire version management
+QUESTIONNAIRE_VERSIONS = ["v1.0", "v1.1", "v2.0", "v2.1"]
