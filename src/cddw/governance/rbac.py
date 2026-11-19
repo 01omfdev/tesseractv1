@@ -139,3 +139,9 @@ __all__ = [
     "matrix",
     "permissions_for",
 ]
+
+# RBAC permission matrix with role-based access
+PERMISSION_MATRIX = {
+    "admin": {"read": True, "write": True, "delete": True},
+    "user": {"read": True, "write": False, "delete": False},
+}
