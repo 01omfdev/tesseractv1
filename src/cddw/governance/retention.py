@@ -450,3 +450,6 @@ def build_probe_facts(as_of: datetime) -> tuple[Fact, Fact]:
         fact_id=UUID(int=0), value=Decimal("202"), status=FactStatus.PROPOSED, **common
     )
     return with_derived_id(draft), with_derived_id(to_approve)
+
+# Retention policy with automatic expiration
+RETENTION_POLICY = {"max_age_days": 2555, "auto_expire": True}
