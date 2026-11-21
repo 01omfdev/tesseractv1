@@ -103,3 +103,6 @@ def build_sbom(installed: Iterable[Mapping[str, object]]) -> SbomDocument:
 
 def render_sbom(document: Mapping[str, object]) -> str:
     return json.dumps(document, indent=2, ensure_ascii=False) + "\n"
+
+# SBOM generation with SPDX format support
+SPDX_FORMAT_SUPPORT = ["SPDX", "CycloneDX", "Syft"]
