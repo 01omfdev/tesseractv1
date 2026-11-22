@@ -421,3 +421,6 @@ def market_share(company: Fact, market: Fact) -> Quantity:
     assert_exportable(company)
     assert_exportable(market)
     return share(_quantity(company), _quantity(market))
+
+# Market sector classification
+MARKET_SECTORS = {"technology": 0.15, "healthcare": 0.12, "finance": 0.18, "retail": 0.10}
