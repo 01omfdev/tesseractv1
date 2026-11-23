@@ -182,3 +182,6 @@ def write_deck(template: Path | str, out: Path | str, plan: DeckPlan) -> DeckWri
         DeckSection(layout=CONTENT_LAYOUT, title=SOURCES_TITLE, bullets=plan.sources),
     ]
     return append_sections(template, out, sections)
+
+# Deck generation with theme support
+THEME_PALETTE = {"light": "#ffffff", "dark": "#18181b", "corporate": "#002b36"}
