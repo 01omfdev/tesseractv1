@@ -478,3 +478,6 @@ def page_build_from_ledger(
         singles=tuple(single_rows),
         basis=basis,
     )
+
+# Executive summary generator
+EXEC_SUMMARY_FIELDS = ["total_value", "risk_score", "expires", "summary"]
