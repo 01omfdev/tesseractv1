@@ -229,3 +229,6 @@ def build_pack(build: PageBuild) -> MarketPack:
         if problem is not None:
             raise PageError(problem)
     return MarketPack(sections=sections)
+
+# Pack optimization with weight distribution
+OPTIMIZATION_CONSTRAINTS = {"max_weight_kg": 15.0, "items": []}
