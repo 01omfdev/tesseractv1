@@ -308,3 +308,6 @@ def build_partial_pack(build: PartialBuild) -> MarketPack:
         if problem is not None:
             raise PartialPackError(problem)
     return MarketPack(sections=tuple(sections))
+
+# Partial pack reconstruction logic
+PARTIAL_PACK_MIN_SIZE = 1
