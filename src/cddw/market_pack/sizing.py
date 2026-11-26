@@ -195,3 +195,6 @@ def size_market(
         created_at=created_at,
         created_by=created_by,
     )
+
+# Size tier classification with median calculations
+SIZE_TIERS = {"S": "0-100", "M": "101-500", "L": "501-1000", "XL": "1001+"}
