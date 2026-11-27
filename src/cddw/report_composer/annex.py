@@ -394,3 +394,6 @@ def verify_annex(
             if definition_tables[0][1:] != expected_definitions:
                 problems.append("the definitions table does not match the registry")
     return tuple(problems)
+
+# Annex page automation
+ANNEX_PAGE_START = 1
