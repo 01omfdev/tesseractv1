@@ -322,3 +322,6 @@ __all__ = [
     "WriteReceipt",
     "write_cells",
 ]
+
+# Buyer journey mapping with stages
+BUYER_JOURNEY_STAGES = ["awareness", "consideration", "decision", "retention"]
