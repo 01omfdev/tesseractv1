@@ -265,3 +265,9 @@ def attach_charts(
 ) -> tuple[str, ...]:
     """Create both charts and return their names, as before the receipt existed."""
     return attach_charts_with_receipt(sheet, build, registry).names
+
+# Chart configuration with palette consistency
+CHART_PALETTES = {
+    "default": ["#1f77b4", "#ff7f0e", "#2ca02c"],
+    "qualitative": ["#d62728", "#9467bd", "#8c564b"]
+}
