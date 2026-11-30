@@ -1,0 +1,1234 @@
+{
+  "note": "P0-14 golden set: 200 indexed pages from the three D2 filings. Each page's text hash pins what the golden set covers; the document hash pins the file the index was built from.",
+  "generated_at": "2026-11-24T05:11:38.773720+00:00",
+  "total": 200,
+  "rule": "Each page count is allocated in proportion to the document's indexed pages (largest remainder, document order on ties), then the allocated pages are spread evenly across 1..N.",
+  "documents": [
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+      "rendition": "eval/source_ledger/d2/renditions/INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "index": "eval/source_ledger/d2/indices/4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160.json",
+      "indexed_pages": 105,
+      "golden_pages": 40
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec",
+      "rendition": "eval/source_ledger/d2/renditions/WDAY-10K-FY2026.pdf",
+      "index": "eval/source_ledger/d2/indices/457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec.json",
+      "indexed_pages": 150,
+      "golden_pages": 57
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+      "rendition": "eval/source_ledger/d2/renditions/SAGE-AR-FY2025.pdf",
+      "index": "eval/source_ledger/d2/indices/21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b.json",
+      "indexed_pages": 268,
+      "golden_pages": 103
+    }
+  ],
+  "entries": [
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 1,
+      "page_sha256": "69ee8867435e19163b238614745327fd5e146c7e006a547d0299298750abb91f",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 4,
+      "page_sha256": "af12e8a4be81abd7f918baf620b1ad068d4087e64189e679dc5ff5541a1437d0",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 6,
+      "page_sha256": "173f0d90d31112d4839b0953c2e340de5638cfa90545cb083e3c76cca2e37e26",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 9,
+      "page_sha256": "0c9586cb5de0d8ce07380b2b325dd8f8d69c1475f9b7dc1639c2d57ce4b91141",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 12,
+      "page_sha256": "ef7da4225ee9faecf798a9f5eb8e6dcbfcf7002dcf9f35ca3337454a9452427f",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 14,
+      "page_sha256": "8a959f14f0baa8915fb42fbda1fd2a6c06f8860e9e85e0680a151a4811b401b7",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 17,
+      "page_sha256": "9c06ad9f13a0c896c77d18e1f0d1e09d854e660cd0017e3b1dd41663bc4589d1",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 20,
+      "page_sha256": "5e68672e69f3144abe3999cad48a040d746a744047395b796ea69002fe8135d5",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 22,
+      "page_sha256": "18f0a2ec3f52ab8a9246649df0e1c7f6b00150730adf5f61f5ee2df5948aaf7c",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 25,
+      "page_sha256": "6f42ce6248cb610474ba6fc56abc38f1a2dde30313b554fabdf15e0a9639dd33",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 28,
+      "page_sha256": "1ae910d1d83219f3945617e8a43ea0477e8aa9ae654f67621f6eef61fd19b922",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 30,
+      "page_sha256": "cfa47dad810cb4f105119c0cf5790b79d17ec87f16a4f0a389273edddc6850dc",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 33,
+      "page_sha256": "eb1e73d5369c6e49b1a60250b0c4fa254652123b7518ac57c0307e5f1d9023af",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 36,
+      "page_sha256": "f3c60cf123a7b2e0d668644ae848c1b88323fceca2fe827ce67d689e842fd402",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 38,
+      "page_sha256": "9f24835e956d3dbe1faf1951980ca4532b74e0f2fd6659b2a5bcf0067a5d2967",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 41,
+      "page_sha256": "9d3e8c46823f4883ce5085d82ba40fb3eb29f339873660f9191c81dbe39541da",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 44,
+      "page_sha256": "802d69d816eeaed6ae4d319eb30edcbeadf628919397ad252cd01edcb8418cef",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 46,
+      "page_sha256": "4d78be622b40c2621747a588ba79a7e921589222c61bc4e1cf6edf8815af2adb",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 49,
+      "page_sha256": "1b85a3c60a6dc904434365e6154dbb0ad27984121697e7f6f3341dab2dc500dc",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 52,
+      "page_sha256": "e313d3a7ab665f4c0289341b7959b0d201fc03599b7d8e812779859736f26fc9",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 54,
+      "page_sha256": "6e46ec9eb99e190508fbc9858050d600ab346845b612d4810366d2573ba58375",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 57,
+      "page_sha256": "767ec2a64f5f2af0fc27309dae0248c649c4ec8984ce2e0733230ffca1390861",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 60,
+      "page_sha256": "18246c7e22759d27b1cd8248a5ea66dfe68411403612db198df54399c85b9bd9",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 62,
+      "page_sha256": "2e8776b968cfe89197e990b467f5dff8644a39a3fd16ed315f18e48cdfe44405",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 65,
+      "page_sha256": "60e7f04165adc69246ec29a591ec26e216bc86e57a2b31bd887a55feaf59453d",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 68,
+      "page_sha256": "9b0caebf71ce9133461fc34faeeb74ccdffeddc8d6305a0e065f0ba5a040a679",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 70,
+      "page_sha256": "7c4aa642a8423ee674b0c4e83e51859b3557e5b16852c25b9b988e7326eb6958",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 73,
+      "page_sha256": "f69cc29bd20c37aaa58c915422bc74c7a50b10158ce989bd741b1013ea711ec7",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 76,
+      "page_sha256": "3403f450271264fea4ecdde0db3d9193916bc69b61f5083aa1a826635a5ff1f6",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 78,
+      "page_sha256": "e89674d3653711461dd9d2bbcf3851163a1b949b61d028acaac34f0f8e2f9b87",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 81,
+      "page_sha256": "c2e7e23d0220a0f84cbbe9c655427f5053f95b4945f93bce461daef01a1fe755",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 84,
+      "page_sha256": "b549138e67bb9885c7087b97f85caa0d6c9e998fe62f2bfdaaac20c17340f9b3",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 86,
+      "page_sha256": "e26885c1d252fd857c6ce0d4906a2d637785d5f8a465898b8666030a247d5948",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 89,
+      "page_sha256": "51d7a67dfcb9b29c883cb88aecaac96d853def12d7633924fb0fd802b2ec481b",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 92,
+      "page_sha256": "edf99c5cffdeb9679989c976fec3eb4d520338184d869614fe0fcf8bd6a5270c",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 94,
+      "page_sha256": "af22273769cd8f10ed3779da8a44b4be660458fb378daccc6395904bd352f079",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 97,
+      "page_sha256": "ea75db0765bc9a5fbbc07d147fd05400c79b155911a6d1458a487fa1ebe230e8",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 100,
+      "page_sha256": "fce5f369c981bcf963075305ab6ccfa4b9d1549b9ee98f7c35a561c52f7f1430",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 102,
+      "page_sha256": "1fd39fcbdafce522c86f248245ab009dbc97f3b8777a5724fb180bf91b879541",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "page": 105,
+      "page_sha256": "f29042f918db44bd0c06349790d36ddd4f190af2357c522db3b5805d0dd86aa8",
+      "document_sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 1,
+      "page_sha256": "0aa826ac24b02700c4645022ce1435d0700d07024d1e9a4d1cff494c3d308a5e",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 4,
+      "page_sha256": "b1bff32901b77c5e51a57d6a0b3a5dbeb0cf5054b7c4fb3ad5c49b9d8938334f",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 6,
+      "page_sha256": "ccbc763b6e9df1ec1e22111894ff239a6706151bb89b9ac349421b18bb149b4d",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 9,
+      "page_sha256": "e0528896c100ac0dc9eb9805f62482a420e651dcf061198e98191119c9e15100",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 12,
+      "page_sha256": "06b099f97b4096cb9ef3dc523ed31761040b60b7708161a658dcc83b868a6a6c",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 14,
+      "page_sha256": "a1ec7eafe608fab343794bf1e302d316c1998d2fb14982cb9a167b5f366dfaac",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 17,
+      "page_sha256": "0d1fe003c05d661306e9f3415274577e89925c3e60028994af4c147fc0fea6ed",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 20,
+      "page_sha256": "d2db0d266dea0976db5005984a506dc6c86e630bd18f4b3481748409c6bf047e",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 22,
+      "page_sha256": "079bff3c788067593c1808297b48a110d2f4c35b5a13841f97c26a00ba1b1438",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 25,
+      "page_sha256": "86f56ac23b1ad8f00806cb3917253b125d58cac170e19a0a402ac11ae416eb0e",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 28,
+      "page_sha256": "ff48e63e44f09d4701cd76554842f49f23d0f3b7c94a7d149f579c42e91cf971",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 30,
+      "page_sha256": "7678b3ae3288a2729d1ad4f449bf3262a24765a0bd8782c648fa3a339ec02d92",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 33,
+      "page_sha256": "349d3791fff3c38908fb4d0e3d622196513d9f5e2916cae9516207d1d70e9a95",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 36,
+      "page_sha256": "b5bf0cdebc3b53c76419479f3aba1c882b0a0b801d15d3ad3907bc93d0156d6d",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 38,
+      "page_sha256": "245d9bde991e53ea4755392c6b070959e44ad053664b2e73b292d0038735ef85",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 41,
+      "page_sha256": "bbd11cac9c5ff02eecf94e67a8ad081d6187ce8debffe57c5b97183b56a96223",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 44,
+      "page_sha256": "ff98ffdace73010d531bb6bc58a2563b19456ae35bca7448914b64119f112e65",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 46,
+      "page_sha256": "82c8c681febabf43331e145b41a99fb030872b5a7f3fad17dbd23d25a1c30500",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 49,
+      "page_sha256": "c4fcf672747db373e3be9b538562af434d2ea8ee34d9b8a4d6ddbfd3df250ce9",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 52,
+      "page_sha256": "7c4f625b7cd17092dbe950714ab353ed55570083eaaae246b0a4dbc305dc3a85",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 54,
+      "page_sha256": "e080557ddf26681cda00e20b015530d9db65389d1983a55b02ef55a39c857de5",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 57,
+      "page_sha256": "d8402b06eade173f3e6dda74607e682ee960e3ad6596693a01d9b5035621b012",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 60,
+      "page_sha256": "165b2ff5ce314e8d6a19560f44cc626f597b5f1847dcf83fb7bcd61a82132a8d",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 62,
+      "page_sha256": "7ae3aed0fac6f932e7c07196b5ab55794847b24e68b1353d7979504e4776ebd2",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 65,
+      "page_sha256": "ee6d2c5b1cd5800850980b5e43c65bbffe08aa6b09d1669d1f85157908499891",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 68,
+      "page_sha256": "9876d4c86b1ff629eed0f979bb10da68c3feaf9273fde186b6725c687d2d50d2",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 70,
+      "page_sha256": "ddd178cd6bdae86bd738dafefccd8cfcd10e2c9adf1733c0bd00147eca2b4daf",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 73,
+      "page_sha256": "e26cf1445d2653011b071b637839470b63379d5c495448c49d8f3126021913a4",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 76,
+      "page_sha256": "9fb8ce069352b6365190a59971f1bb670964546a09887db439a9597603c48b20",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 78,
+      "page_sha256": "2275539099cf2f91e6612987e804f03107440f4c4f51a2e863ac05e7a1c91f18",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 81,
+      "page_sha256": "03650fbaa86b250c3f1d471a2ba2381b9239338c90584e9fb944691643323129",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 83,
+      "page_sha256": "b03189e87e7f8080da5379655659f793c60d5e149ca45ad481a89c3d1b4d4de5",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 86,
+      "page_sha256": "aa667bb31023310b6dc27cdd465cc5da4b9f04faa567f8f2ba023a06ef3f3e9c",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 89,
+      "page_sha256": "0f0dbf945ccfcb746f40710cd846d04fea99770d29f51ad32d6a47c4dcd682ce",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 91,
+      "page_sha256": "d59b7ad1ae8fc605838c1b6387b62392017ec583414b53e6c3dee143306b09d2",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 94,
+      "page_sha256": "36325e69b9beb170e0493f03fa46bc78b1d4f53a1de855ab4473dd2ddc9bafa3",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 97,
+      "page_sha256": "64584b8f78d39caec69b952141476621d41b2a6452d1393efa64b3ada5f2009f",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 99,
+      "page_sha256": "67a067a7c0eef317c4afd3f711ba48db80266a49d56c1a7d24523bdf0706fe68",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 102,
+      "page_sha256": "a270765e9676e447b7789d1c5ec9c2f3f5dd9f7c49967050482ede7fe6f29747",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 105,
+      "page_sha256": "770b4215cf1d3fcbbedfd9ceffab44d1a814f3634d94b3f17c87e94f1f9457b9",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 107,
+      "page_sha256": "4270da18853c70f8fc70e066d4c157eee8f515ad035990c7f62fdec3e878421b",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 110,
+      "page_sha256": "d54831fea9edbd462962d3fca36e157396fa7c169d29ff0f37fa293bb487d491",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 113,
+      "page_sha256": "8ec978969f1f312692d3bc825059b7326ff05655c16cc9c650848d74d8edd985",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 115,
+      "page_sha256": "8c0daaa3e418c0ac34991042c811ce1951dfcd06e8c8fa2cdaf34aa012d1fa3f",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 118,
+      "page_sha256": "5270120108ba10bd4bf0ae2348a21417e0255fddc435f15e9685cec6465589bc",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 121,
+      "page_sha256": "560dc693074291bcfaa3f6c6d31cacdbba8ebe6425aa2200517dcb77ba501d18",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 123,
+      "page_sha256": "0fb4c8efef22cc76e45025cf0334848e33dcb9c90f2c68b85483b53e99364e90",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 126,
+      "page_sha256": "00b689dc0c8214b319cbad063a0bc8a393566d4040c1a26fa3ed201adc3c7b79",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 129,
+      "page_sha256": "337820cb18c15fe707d95b5240ed2821b4f14c4aa65bde4f512bc86ac280c33d",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 131,
+      "page_sha256": "e21ac0c4322cc290cc519209787be97a122cb2a3cf77ff2265c9758d5f3fa1ef",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 134,
+      "page_sha256": "642de22c0f2bf45db014ac008a3871444813a414c16d5d4932dbc3bfa130e0f7",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 137,
+      "page_sha256": "79324f1ac1eadeb2c1995ad6530f98ea81fe5c807e6d29e06a08b392af04c7ba",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 139,
+      "page_sha256": "192c2edeee21ba0d2a4db919a3be06b5fec4afa24ee6d4eb7abdf3f476a71028",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 142,
+      "page_sha256": "42bb1a6300e12cc29d781664f75f4866e74e632df3da53f2d658a8473501f5f3",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 145,
+      "page_sha256": "e4465f25a6d8e6d81671443e4b3162acd1350e263bee23967d80250b99bcb4dc",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 147,
+      "page_sha256": "8c738846dc351e116eb6b7b66b4b63fd2635107c544f2720567d72393745fc7d",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "WDAY-10K-FY2026.pdf",
+      "page": 150,
+      "page_sha256": "bebac16ef9e7f605522ef37511aebc198fc9089eadefe52a7cc3d544eff575ad",
+      "document_sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 1,
+      "page_sha256": "66cf871c0b84adffec205a56190f3dd16cc569c054cb837034f00e2ffe97f08a",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 4,
+      "page_sha256": "5d3d18eee375836ac28e1d87bbe7d133e4b0e9e9a496187efee1c3d8e25cd973",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 6,
+      "page_sha256": "cddfd954a0e210210a58223f4b10a652293b6a2f717e3bb92d1701d7b6ad7cd1",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 9,
+      "page_sha256": "681068fe74fe2e97be83032986ead4eadede5c46d8fc4262dc7f3414c4eacaa4",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 11,
+      "page_sha256": "fc6b4187135f045746d81fa1316500275703c7a1289d589af11cb76016a3c97e",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 14,
+      "page_sha256": "afb774316c08b206b9cd1c330c5cb88866caf281e5fb8b07f7fd585a0db94b84",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 17,
+      "page_sha256": "e24ff6d4d72db82e1716574b415a6e4e97577895a56fb03bd10a20043d436bf9",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 19,
+      "page_sha256": "5f59948570c2a5a7341d6f0091cd03deb7184158c42bea50a35da34d062f7baf",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 22,
+      "page_sha256": "4f7d75f612503037a7cc4d0557f76181c8db85e6cbeb52a68e48649c4f5f61a8",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 25,
+      "page_sha256": "1224e4b9feae1750431f6770a36e87f75d3d8e7bf31d2f3d8bcdda0f6051c97a",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 27,
+      "page_sha256": "1535083e5748f608c18a40e3b32ffaf5a6094891b68308114e6309b9a7d5fa14",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 30,
+      "page_sha256": "d64b5a8a5f96724719bb2f62cf9d0dd91e464ce153ad6701aa2cd4c14f7c8072",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 32,
+      "page_sha256": "448c1c7aaa106adf765fb92a6bb6f830b0aeec07a6b53074b5f5ada869f96a28",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 35,
+      "page_sha256": "2452eb23d8cc2c032fedc5721c631861edc24d487db4c3028119fd06dba3839c",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 38,
+      "page_sha256": "7d3de346246dd776764f6522160bc98d97b12d339d8baed4118d26eca4e4f10d",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 40,
+      "page_sha256": "0f7d376e2f3cfd4e2d3c3bd72fcb15cddef1b3d525ca4e5817f4419336384a9a",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 43,
+      "page_sha256": "4022e73a6b58d6c662fa4369dfc49015e5b7c0b59d1f90ee056f656598f4cc36",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 46,
+      "page_sha256": "559c5fbc8168e0481fe3f0919e6f6b743162820cab82e149f4a136bc2b6f74c6",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 48,
+      "page_sha256": "235b1e1fac4fcc13a3e08676e90c09ab9e66b327a09c4188717332f5ec72c07d",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 51,
+      "page_sha256": "c47b47076c012e87ec79ba4368c4edbb6adc98bbdda6593c08e84e3148451d3a",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 53,
+      "page_sha256": "f57b582d87f921393d94b7067f989a440d0a04b84ceb0efb70df003a6721eb55",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 56,
+      "page_sha256": "b367bc36cd1f00a9ae449af3f9e9fc04fb310d4f34c06d5fe9d2c15f553be226",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 59,
+      "page_sha256": "d45482e10eaff17da4e8766aaba032adb03ad73448486087128808bab3045135",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 61,
+      "page_sha256": "17846a71a3d06b4caf1558b250901fb89843c13a9a43ccb36c86a66ced8ac18e",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 64,
+      "page_sha256": "ba4f6d61e60eb40f6e660375ab1a242f29a731cf6ed89a85afc7e5cbd04114ad",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 66,
+      "page_sha256": "04ce6869fffe1e7740c285ab291c9d09febeb8b6abbe80e3f570f6844ef1bdcc",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 69,
+      "page_sha256": "c0d7ac4f6297fbc17741eb1acd3c275e31981abcf975ba6dce480c0dfe00d979",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 72,
+      "page_sha256": "8cbe49124c3c9626f5d244fbc91212e43d70f95d72f03842630608acc98f841d",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 74,
+      "page_sha256": "9f221eb23fa1cc06ab433c26a008b7f870d869eb6dc6404fd2d9c5d26b542809",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 77,
+      "page_sha256": "3a93d8fd6c4947a979afb73728e293126bec6743c318b191a581d40dbaa84c54",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 80,
+      "page_sha256": "9874cedf81dd6bf6731a17b1eddcce89708890f746d557337312a595d0179255",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 82,
+      "page_sha256": "f0048b6faa8ba601e0341836079f11c9ced9e5edf2ff542d89df146462e68542",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 85,
+      "page_sha256": "1df5f2fcd98c3914882e706f12a5cf093c66d75680a924b4e4973498fabd2e12",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 87,
+      "page_sha256": "a97f8956a27946d9d5964be9f4c88a3ca9de9b496cf8f4291537c03b90b549d7",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 90,
+      "page_sha256": "8b89507e02e1fcda65be48b15db249046047db87087426160423afb889bffee7",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 93,
+      "page_sha256": "3399fc6d6cafc3847ae73f8f86ca9bece02e4d3a4d07fbcbbe605c09140ef87b",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 95,
+      "page_sha256": "3c53a84dbb0137f24d708704259c2629fe955276997d8c90b7fb2d021c7c2aa7",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 98,
+      "page_sha256": "7c734d5882772890dd0dbdb63e6cf9916cd30c0e6f65ac1e2e0f043c3f11c621",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 100,
+      "page_sha256": "729f700229e07c096c93d3a6797e979431a7ff56a92ebb20d4da23e21ddf711a",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 103,
+      "page_sha256": "904177fde04af62beacf283dbd3c1d095e6e657063cd6cbf8bb04033db3c42c1",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 106,
+      "page_sha256": "5483bd5623978b869b36bb39a567b5777506baae259a781f544980e3e3b9d364",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 108,
+      "page_sha256": "0b63a31c2c42e227603eb696a877dafd5be36dd6d332c3ea7239c3c4e942cf64",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 111,
+      "page_sha256": "f45a358cfc9e6ac0d503e0a9edacc3c75b9488bf86812ee20564311d40dba686",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 114,
+      "page_sha256": "8042dca05ee5eced8bdf443d775c7ef800fbffcddb086d7d72026e3aa6b8ccf0",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 116,
+      "page_sha256": "c79ebe03d6c50edd956a71c40e652d43f95d6e6a419bb3b3bdae6686d486048c",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 119,
+      "page_sha256": "31abc79f1afb6bfdf6f0a728bf5c5ab01487186b2326365077fafb48f77f59a3",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 121,
+      "page_sha256": "ea679d7c8da97ff4ac531c5645827ed528c7035713447fa1d278428de3aa98c5",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 124,
+      "page_sha256": "2c7a4f077ae88208481439549e8138305ef595c738bd152241373ba6a927236f",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 127,
+      "page_sha256": "c70aabc335fd56459e263e437f15a46d752d1a5465e256264cc4d90708e830eb",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 129,
+      "page_sha256": "39760781c304f8bc6f2b69bef06947c1de38b34ae9352f14addb9bef47bb0a4c",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 132,
+      "page_sha256": "596811c4a3a74e2559f3215a4ee3cfdd65378126a3ee57773edcce2530e72991",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 134,
+      "page_sha256": "3e9666997a961755a7c9097c4330e48fc20184f2f966a8e0621c69c232104f33",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 137,
+      "page_sha256": "992ab4dd8616ac99504cde555957f2630d0f4434eacaa91805ee7b5004934a13",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 140,
+      "page_sha256": "3ecfbb45bb28a01d8ce36df5aabe95ae7ae07611cd299b9098acc435bf7ab52a",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 142,
+      "page_sha256": "c4941a841f8f6169647379c63efda04ffd6249cd6cfff6196aa0a3e0b8bdf513",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 145,
+      "page_sha256": "16aa7bded7f4b90e3b7fcd3cc72c3216e9010c40430d5d9114bf1f3bbd5648f2",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 148,
+      "page_sha256": "7f3410fd97f432c4edeafb5047abbc4e568e511a0beb61b41f9085a85c043e32",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 150,
+      "page_sha256": "1abd802d3c1bf0ee0da3e4744d81e10c08725c4d37511b11770f90f02880d7d3",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 153,
+      "page_sha256": "fe13db50de704bd5b5ec85eaf34d2d11e3542b84742fcf1ef1ea1ca68811cbfb",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 155,
+      "page_sha256": "f116621b054add5d9ee5af76c10e8df094283538a5105218fd69a9c887db987f",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 158,
+      "page_sha256": "db0ac03e6fff2491074b865890f974f663e2777fce85633a2294af9601053b1e",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 161,
+      "page_sha256": "820eba4524da7ad9976a45222c8e4242ec847452e68f7739352c3cf8c90b3885",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 163,
+      "page_sha256": "dd80a3862cd5616acbc5652cca1e148307db35535546981e003c6533201381e6",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 166,
+      "page_sha256": "c0322d6236b4e94a22ee460f484696f9a3bdc7ec73a2e1267eddd4fae9122946",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 169,
+      "page_sha256": "b96a31bc0c73a5eef541da08bc79a7170aae288d204e3a08e8ea392b648b23aa",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 171,
+      "page_sha256": "588245175e78e1845435d611f5dc3bfb6ed7c71d1e65623c8d4a75f4339bb5e8",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 174,
+      "page_sha256": "4c6467ab60bd4ac8dacd6e2b5b4ee4ab3cbc68c59ca1eb871ed5bb5f75c652f2",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 176,
+      "page_sha256": "3f9cd2c8eb70d9943cd0002763d48ef6f52c7084a02d1a1cff5cc4efc574b1e1",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 179,
+      "page_sha256": "1636a7a76240cb9184fc0de7f1cbda525d2890434fbf75c2d878e0caaf85d929",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 182,
+      "page_sha256": "6e6e02c7e5d0a9d1c8114b27449226be56f1d6d684fe8bdcf31ef24bc41d41ed",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 184,
+      "page_sha256": "888c75e2da169efd292c5d1035caaa53c6b594ffef23183b4e8fa0a38b551325",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 187,
+      "page_sha256": "60c64017aab48c41e5bebc31cc2a32a19ad5e6972d0fb6f81d2290af2c19855c",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 189,
+      "page_sha256": "e6bbfc896fcb2fde87cf288286c756f8485ffa5bffc6b1db0b177a1c397c9d12",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 192,
+      "page_sha256": "e8fb1e938b481ba3df830a627f8724ec3af45b18c3490b0cb501e3363ada8eb9",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 195,
+      "page_sha256": "34642e1c5b594ed2ea1106bba0811f263bc8b4e7036d42d565d89be605fd97c3",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 197,
+      "page_sha256": "13c615405f97734ead06dd874dfa1d55496a64275f77998d634213e24c456fb3",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 200,
+      "page_sha256": "ad5ce3a9ef8a4abc9fbc503ececcbf84fed0b5c5d122926072ef0555dfb4c655",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 203,
+      "page_sha256": "a3a24fb39644285458df2b108d4674468d1afe20e0700a05332f0507228c5e08",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 205,
+      "page_sha256": "81abbee13435c26097fd6605a5d08fad8309e6e581cea7586cf2b5b2b1aa1655",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 208,
+      "page_sha256": "4dbf3f2bfd621792e3071da6cd64ef4d3e1fd22a5af31ce8e44c9bf3fcc3acc3",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 210,
+      "page_sha256": "96dcfa0264da0c283ff7ec46850d75cd17b0813022d727fa8ad83e263bd44cdb",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 213,
+      "page_sha256": "b3fc2bfb83409f551c0e923bddf18cd3a980e869c325d9b84c7e5817fa76b252",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 216,
+      "page_sha256": "9297d1fa3e944e44efbac5b78bb6f2c8202b4ad284ef6798eb7a21a36f65452f",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 218,
+      "page_sha256": "c46766cb8821108619015ad0c325e9668eb3f082d413635666098e72176c8e2b",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 221,
+      "page_sha256": "e3e00b6eeace7a25f6b328c018b80fd2ba53ae9879b4d3072218c97ca2a31451",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 224,
+      "page_sha256": "b971442973e291e888709cc6bc211bcaea1209730c551f6938cc8c1babfec471",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 226,
+      "page_sha256": "a242fddf388a4ed6a4e51f657b62be8209639bb30d3533b3b7813579329c9fc7",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 229,
+      "page_sha256": "523166e48fa539e72d966764b68691aab489bf23d8448994778bdab803ad4f36",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 231,
+      "page_sha256": "852ef34ff0d70879eaf609f7deb135f5b47d1283369c865fe25cfc5a5e4f19c6",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 234,
+      "page_sha256": "fe9d365261c5ff73a2adac27623145b380fb27ff9c86dd684a61fcb114a58d96",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 237,
+      "page_sha256": "eeff8f37c3b93c333cf4b40ce23576af899eeec5d531e54c89dce5bd3bc8d8e2",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 239,
+      "page_sha256": "d8203dbd827fbedffcbbaf2b969bfe7957d4c39e5625cd289d89f52714aad02c",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 242,
+      "page_sha256": "debad5e94654cd52ec7a282c4d384061117ff455b8cbcda36685b904fa24d6e5",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 244,
+      "page_sha256": "f459ed8bb4f16b68d639b514b4ee7d741de9cd26e50f48c4a75bb3109a5d1ce5",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 247,
+      "page_sha256": "e2ea955ae856ab67a56e581aecbb209a381ba78ea0d9953fe9a30a64ee871721",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 250,
+      "page_sha256": "1d46757eeafeb9a94c9214510c1604df222d64d3f3ce1946f11e128de78619a1",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 252,
+      "page_sha256": "f00b59a6cbc5da446e5e46bca363b08bdbddc3de75dffc8cb5f387469064e939",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 255,
+      "page_sha256": "73c77a323802d400e494be3ad5c06c0eaa04ec290243b955792d5cc3a577f627",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 258,
+      "page_sha256": "f8b449dbddc9fe26afe8486279e0a7efa4a56975efc807c2148e3fdd8097bdd9",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 260,
+      "page_sha256": "d3ad6f782fed422fab1aad37c08fce03582678c0982d225c47e5bb3444b69dfd",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 263,
+      "page_sha256": "b1e8d301085442f26d1ad5c5be2933e83d0b34f62ee8cea6c476ead0a6bb22a1",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 265,
+      "page_sha256": "d96672edce5346a7935db5eb1a17a2df43d519eda7e07920a8ed5c9e5ad2390b",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    },
+    {
+      "document": "SAGE-AR-FY2025.pdf",
+      "page": 268,
+      "page_sha256": "f929eb22dcf7943af8b1c5e743ae5f26cc1b6ec9b4213ab636aa5bfd25ebe330",
+      "document_sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b"
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "audit_defects": [],
+  "cells": [
+    {
+      "basis": "reported",
+      "competitor": "INTUIT INC.",
+      "currency": "USD",
+      "dimension": "revenue",
+      "document": "CIK0000896878-0000896878-26-000037-intu-20260731.htm",
+      "fact_id": "b65f6df4-e033-53d6-ab2b-16ef19c38ef6",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|d-2025-08-01-2026-07-31|USD|1",
+      "method": "xbrl",
+      "metric": "revenue",
+      "page": null,
+      "period_end": "2026-07-31",
+      "sha256": "b2ec8eabfef57e376b61798ad0344a41fccc0c75597906c9ee05b94e56a28805",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+      "unit": "currency",
+      "value": "21448000000"
+    },
+    {
+      "competitor": "INTUIT INC.",
+      "dimension": "gross_profit",
+      "kind": "not found",
+      "metric": "gross_profit",
+      "reason": "no gross_profit fact stored"
+    },
+    {
+      "competitor": "INTUIT INC.",
+      "dimension": "ebitda",
+      "kind": "not found",
+      "metric": "ebitda",
+      "reason": "no ebitda fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "INTUIT INC.",
+      "currency": "USD",
+      "dimension": "net_income",
+      "document": "CIK0000896878-0000896878-26-000037-intu-20260731.htm",
+      "fact_id": "ea0e0824-b52e-5c15-9bf6-9e20e5e36ae5",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:NetIncomeLoss|d-2025-08-01-2026-07-31|USD|1",
+      "method": "xbrl",
+      "metric": "net_income",
+      "page": null,
+      "period_end": "2026-07-31",
+      "sha256": "b2ec8eabfef57e376b61798ad0344a41fccc0c75597906c9ee05b94e56a28805",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+      "unit": "currency",
+      "value": "4566000000"
+    },
+    {
+      "basis": "reported",
+      "competitor": "INTUIT INC.",
+      "currency": "USD",
+      "dimension": "capex",
+      "document": "CIK0000896878-0000896878-26-000037-intu-20260731.htm",
+      "fact_id": "d799632a-fe22-5f3f-961e-3d374381d567",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:PaymentsToAcquirePropertyPlantAndEquipment|d-2025-08-01-2026-07-31|USD|1",
+      "method": "xbrl",
+      "metric": "capex",
+      "page": null,
+      "period_end": "2026-07-31",
+      "sha256": "b2ec8eabfef57e376b61798ad0344a41fccc0c75597906c9ee05b94e56a28805",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+      "unit": "currency",
+      "value": "175000000"
+    },
+    {
+      "competitor": "INTUIT INC.",
+      "dimension": "net_debt",
+      "kind": "not found",
+      "metric": "net_debt",
+      "reason": "no net_debt fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "INTUIT INC.",
+      "currency": null,
+      "dimension": "headcount",
+      "document": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "fact_id": "d5c88d38-2cff-5466-82d3-d5a459761bcb",
+      "instant": "2026-07-31",
+      "kind": "sourced",
+      "locator": null,
+      "method": "text",
+      "metric": "headcount",
+      "page": 12,
+      "period_end": null,
+      "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+      "source_url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf",
+      "unit": "count",
+      "value": "18600"
+    },
+    {
+      "competitor": "INTUIT INC.",
+      "dimension": "order_backlog",
+      "kind": "not found",
+      "metric": "order_backlog",
+      "reason": "no order_backlog fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Workday, Inc.",
+      "currency": "USD",
+      "dimension": "revenue",
+      "document": "CIK0001327811-0001327811-26-000014-wday-20260131.htm",
+      "fact_id": "274d4813-bc39-57dc-923c-6598c535c1a7",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|d-2025-02-01-2026-01-31|USD|1",
+      "method": "xbrl",
+      "metric": "revenue",
+      "page": null,
+      "period_end": "2026-01-31",
+      "sha256": "3b401c482239dcca76d68e1920883dd4cec197931ec71152c68e2f7f6734438d",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+      "unit": "currency",
+      "value": "9552000000"
+    },
+    {
+      "competitor": "Workday, Inc.",
+      "dimension": "gross_profit",
+      "kind": "not found",
+      "metric": "gross_profit",
+      "reason": "no gross_profit fact stored"
+    },
+    {
+      "competitor": "Workday, Inc.",
+      "dimension": "ebitda",
+      "kind": "not found",
+      "metric": "ebitda",
+      "reason": "no ebitda fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Workday, Inc.",
+      "currency": "USD",
+      "dimension": "net_income",
+      "document": "CIK0001327811-0001327811-26-000014-wday-20260131.htm",
+      "fact_id": "774b961c-0b21-5d33-890e-49ee0fea2541",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:NetIncomeLoss|d-2025-02-01-2026-01-31|USD|1",
+      "method": "xbrl",
+      "metric": "net_income",
+      "page": null,
+      "period_end": "2026-01-31",
+      "sha256": "3b401c482239dcca76d68e1920883dd4cec197931ec71152c68e2f7f6734438d",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+      "unit": "currency",
+      "value": "693000000"
+    },
+    {
+      "competitor": "Workday, Inc.",
+      "dimension": "capex",
+      "kind": "not found",
+      "metric": "capex",
+      "reason": "no capex fact stored"
+    },
+    {
+      "competitor": "Workday, Inc.",
+      "dimension": "net_debt",
+      "kind": "not found",
+      "metric": "net_debt",
+      "reason": "no net_debt fact stored"
+    },
+    {
+      "competitor": "Workday, Inc.",
+      "dimension": "headcount",
+      "kind": "not found",
+      "metric": "headcount",
+      "reason": "no headcount fact stored"
+    },
+    {
+      "competitor": "Workday, Inc.",
+      "dimension": "order_backlog",
+      "kind": "not found",
+      "metric": "order_backlog",
+      "reason": "no order_backlog fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Veeva Systems Inc.",
+      "currency": "USD",
+      "dimension": "revenue",
+      "document": "CIK0001393052-0001393052-26-000014-veev-20260131.htm",
+      "fact_id": "a171d419-98c0-55fe-8a5d-ff326c6c3662",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|d-2025-02-01-2026-01-31|USD|1",
+      "method": "xbrl",
+      "metric": "revenue",
+      "page": null,
+      "period_end": "2026-01-31",
+      "sha256": "c6e21dc46893688959dbc1ef58a87d58240b26ca5fcae69e26e23fd93f7f2969",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm",
+      "unit": "currency",
+      "value": "3195311000"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Veeva Systems Inc.",
+      "currency": "USD",
+      "dimension": "gross_profit",
+      "document": "CIK0001393052-0001393052-26-000014-veev-20260131.htm",
+      "fact_id": "bd2f2fa0-8090-5f3a-814d-2decf66f1058",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:GrossProfit|d-2025-02-01-2026-01-31|USD|1",
+      "method": "xbrl",
+      "metric": "gross_profit",
+      "page": null,
+      "period_end": "2026-01-31",
+      "sha256": "c6e21dc46893688959dbc1ef58a87d58240b26ca5fcae69e26e23fd93f7f2969",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm",
+      "unit": "currency",
+      "value": "2413292000"
+    },
+    {
+      "competitor": "Veeva Systems Inc.",
+      "dimension": "ebitda",
+      "kind": "not found",
+      "metric": "ebitda",
+      "reason": "no ebitda fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Veeva Systems Inc.",
+      "currency": "USD",
+      "dimension": "net_income",
+      "document": "CIK0001393052-0001393052-26-000014-veev-20260131.htm",
+      "fact_id": "8a67a88f-2d51-5e3d-8c33-aa7d8206a3d7",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:NetIncomeLoss|d-2025-02-01-2026-01-31|USD|1",
+      "method": "xbrl",
+      "metric": "net_income",
+      "page": null,
+      "period_end": "2026-01-31",
+      "sha256": "c6e21dc46893688959dbc1ef58a87d58240b26ca5fcae69e26e23fd93f7f2969",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm",
+      "unit": "currency",
+      "value": "908906000"
+    },
+    {
+      "competitor": "Veeva Systems Inc.",
+      "dimension": "capex",
+      "kind": "not found",
+      "metric": "capex",
+      "reason": "no capex fact stored"
+    },
+    {
+      "competitor": "Veeva Systems Inc.",
+      "dimension": "net_debt",
+      "kind": "not found",
+      "metric": "net_debt",
+      "reason": "no net_debt fact stored"
+    },
+    {
+      "competitor": "Veeva Systems Inc.",
+      "dimension": "headcount",
+      "kind": "not found",
+      "metric": "headcount",
+      "reason": "no headcount fact stored"
+    },
+    {
+      "competitor": "Veeva Systems Inc.",
+      "dimension": "order_backlog",
+      "kind": "not found",
+      "metric": "order_backlog",
+      "reason": "no order_backlog fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Tyler Technologies, Inc.",
+      "currency": "USD",
+      "dimension": "revenue",
+      "document": "CIK0000860731-0000860731-26-000016-tyl-20251231.htm",
+      "fact_id": "fc232251-6b41-5745-b5a5-ba00acde704a",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|d-2025-01-01-2025-12-31|USD|1",
+      "method": "xbrl",
+      "metric": "revenue",
+      "page": null,
+      "period_end": "2025-12-31",
+      "sha256": "ea7e486ada77e0de5b08f0a3492f1a1dd94f482dc0db348869a1ac3e930e667b",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm",
+      "unit": "currency",
+      "value": "2332340000"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Tyler Technologies, Inc.",
+      "currency": "USD",
+      "dimension": "gross_profit",
+      "document": "CIK0000860731-0000860731-26-000016-tyl-20251231.htm",
+      "fact_id": "c6474868-0100-5ea7-9f57-f0f800d4796a",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:GrossProfit|d-2025-01-01-2025-12-31|USD|1",
+      "method": "xbrl",
+      "metric": "gross_profit",
+      "page": null,
+      "period_end": "2025-12-31",
+      "sha256": "ea7e486ada77e0de5b08f0a3492f1a1dd94f482dc0db348869a1ac3e930e667b",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm",
+      "unit": "currency",
+      "value": "1083700000"
+    },
+    {
+      "competitor": "Tyler Technologies, Inc.",
+      "dimension": "ebitda",
+      "kind": "not found",
+      "metric": "ebitda",
+      "reason": "no ebitda fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Tyler Technologies, Inc.",
+      "currency": "USD",
+      "dimension": "net_income",
+      "document": "CIK0000860731-0000860731-26-000016-tyl-20251231.htm",
+      "fact_id": "593100d3-300c-56e9-8c85-a3c11044a7e3",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:NetIncomeLoss|d-2025-01-01-2025-12-31|USD|1",
+      "method": "xbrl",
+      "metric": "net_income",
+      "page": null,
+      "period_end": "2025-12-31",
+      "sha256": "ea7e486ada77e0de5b08f0a3492f1a1dd94f482dc0db348869a1ac3e930e667b",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm",
+      "unit": "currency",
+      "value": "315603000"
+    },
+    {
+      "basis": "reported",
+      "competitor": "Tyler Technologies, Inc.",
+      "currency": "USD",
+      "dimension": "capex",
+      "document": "CIK0000860731-0000860731-26-000016-tyl-20251231.htm",
+      "fact_id": "e3beb177-64f4-5cc4-b960-44645e685474",
+      "instant": null,
+      "kind": "sourced",
+      "locator": "ixbrl:us-gaap:PaymentsToAcquirePropertyPlantAndEquipment|d-2025-01-01-2025-12-31|USD|1",
+      "method": "xbrl",
+      "metric": "capex",
+      "page": null,
+      "period_end": "2025-12-31",
+      "sha256": "ea7e486ada77e0de5b08f0a3492f1a1dd94f482dc0db348869a1ac3e930e667b",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm",
+      "unit": "currency",
+      "value": "16015000"
+    },
+    {
+      "competitor": "Tyler Technologies, Inc.",
+      "dimension": "net_debt",
+      "kind": "not found",
+      "metric": "net_debt",
+      "reason": "no net_debt fact stored"
+    },
+    {
+      "competitor": "Tyler Technologies, Inc.",
+      "dimension": "headcount",
+      "kind": "not found",
+      "metric": "headcount",
+      "reason": "no headcount fact stored"
+    },
+    {
+      "competitor": "Tyler Technologies, Inc.",
+      "dimension": "order_backlog",
+      "kind": "not found",
+      "metric": "order_backlog",
+      "reason": "no order_backlog fact stored"
+    },
+    {
+      "competitor": "The Sage Group plc",
+      "dimension": "revenue",
+      "kind": "not found",
+      "metric": "revenue",
+      "reason": "no revenue fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "The Sage Group plc",
+      "currency": "GBP",
+      "dimension": "gross_profit",
+      "document": "SAGE-AR-FY2025.pdf",
+      "fact_id": "2c91ac8e-5cf7-5a05-b6fd-a65528c4b0d4",
+      "instant": null,
+      "kind": "sourced",
+      "locator": null,
+      "method": "table",
+      "metric": "gross_profit",
+      "page": 176,
+      "period_end": "2025-09-30",
+      "sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+      "source_url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/annual%20report/sage-annual-report-2025.pdf",
+      "unit": "currency",
+      "value": "2330000000"
+    },
+    {
+      "competitor": "The Sage Group plc",
+      "dimension": "ebitda",
+      "kind": "not found",
+      "metric": "ebitda",
+      "reason": "no ebitda fact stored"
+    },
+    {
+      "basis": "reported",
+      "competitor": "The Sage Group plc",
+      "currency": "GBP",
+      "dimension": "net_income",
+      "document": "SAGE-AR-FY2025.pdf",
+      "fact_id": "04455728-4bc1-552d-8e09-93fab30d1dab",
+      "instant": null,
+      "kind": "sourced",
+      "locator": null,
+      "method": "table",
+      "metric": "net_income",
+      "page": 176,
+      "period_end": "2025-09-30",
+      "sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+      "source_url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/annual%20report/sage-annual-report-2025.pdf",
+      "unit": "currency",
+      "value": "369000000"
+    },
+    {
+      "basis": "reported",
+      "competitor": "The Sage Group plc",
+      "currency": "GBP",
+      "dimension": "capex",
+      "document": "SAGE-AR-FY2025.pdf",
+      "fact_id": "c23b9f90-e898-5c4e-a1e8-efef63014ac6",
+      "instant": null,
+      "kind": "sourced",
+      "locator": null,
+      "method": "table",
+      "metric": "capex",
+      "page": 181,
+      "period_end": "2025-09-30",
+      "sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+      "source_url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/annual%20report/sage-annual-report-2025.pdf",
+      "unit": "currency",
+      "value": "41000000"
+    },
+    {
+      "basis": "reported",
+      "competitor": "The Sage Group plc",
+      "currency": "GBP",
+      "dimension": "net_debt",
+      "document": "SAGE-AR-FY2025.pdf",
+      "fact_id": "301701b2-11ec-51f5-acbc-079c59527e4e",
+      "instant": "2025-09-30",
+      "kind": "sourced",
+      "locator": null,
+      "method": "text",
+      "metric": "net_debt",
+      "page": 55,
+      "period_end": null,
+      "sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+      "source_url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/annual%20report/sage-annual-report-2025.pdf",
+      "unit": "currency",
+      "value": "1189000000"
+    },
+    {
+      "competitor": "The Sage Group plc",
+      "dimension": "headcount",
+      "kind": "not found",
+      "metric": "headcount",
+      "reason": "no headcount fact stored"
+    },
+    {
+      "competitor": "The Sage Group plc",
+      "dimension": "order_backlog",
+      "kind": "not found",
+      "metric": "order_backlog",
+      "reason": "no order_backlog fact stored"
+    }
+  ],
+  "competitors": 5,
+  "coverage": [
+    {
+      "dimension": "revenue",
+      "missing": 1,
+      "sourced": 4
+    },
+    {
+      "dimension": "gross_profit",
+      "missing": 2,
+      "sourced": 3
+    },
+    {
+      "dimension": "ebitda",
+      "missing": 5,
+      "sourced": 0
+    },
+    {
+      "dimension": "net_income",
+      "missing": 0,
+      "sourced": 5
+    },
+    {
+      "dimension": "capex",
+      "missing": 2,
+      "sourced": 3
+    },
+    {
+      "dimension": "net_debt",
+      "missing": 4,
+      "sourced": 1
+    },
+    {
+      "dimension": "headcount",
+      "missing": 4,
+      "sourced": 1
+    },
+    {
+      "dimension": "order_backlog",
+      "missing": 5,
+      "sourced": 0
+    }
+  ],
+  "dimension_set_version": 1,
+  "documents": [
+    {
+      "doc_id": "b832cd88-ee70-514c-96fb-07b9c234bb01",
+      "filename": "02231246-AA-2026-02-17.pdf",
+      "retrieved_at": "2026-11-21T18:54:02.051345+05:30",
+      "sha256": "d866a03df8893a621887b06f5757dfc9608567481f70c4c6874e4c553df3d210",
+      "source_url": "https://find-and-update.company-information.service.gov.uk/company/02231246/filing-history"
+    },
+    {
+      "doc_id": "1a5eaa25-1b6c-5040-9262-08f193d93eb6",
+      "filename": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "retrieved_at": "2026-11-21T16:50:34+00:00",
+      "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+      "source_url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf"
+    },
+    {
+      "doc_id": "a544e55c-c957-53c4-ad9a-8704f2e94ed1",
+      "filename": "SAGE-AR-FY2025.pdf",
+      "retrieved_at": "2026-11-23T17:59:18+00:00",
+      "sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+      "source_url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/annual%20report/sage-annual-report-2025.pdf"
+    },
+    {
+      "doc_id": "ec33c97a-a29b-5fc4-ab52-fc451e8a9f00",
+      "filename": "WDAY-10K-FY2026.pdf",
+      "retrieved_at": "2026-11-23T17:57:33+00:00",
+      "sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec",
+      "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001327811/57152fd6-bbe2-4e5e-90c7-9ac274b55fff.pdf"
+    },
+    {
+      "doc_id": "bc452cdc-fbd3-58b5-827e-dbf5c5812e03",
+      "filename": "CIK0000896878-0000896878-26-000037-intu-20260731.htm",
+      "retrieved_at": "2026-11-21T12:52:41.967511+00:00",
+      "sha256": "b2ec8eabfef57e376b61798ad0344a41fccc0c75597906c9ee05b94e56a28805",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm"
+    },
+    {
+      "doc_id": "157fdc1f-fcc1-5c21-a080-9cded34b7029",
+      "filename": "CIK0001327811-0001327811-26-000014-wday-20260131.htm",
+      "retrieved_at": "2026-11-21T12:52:41.967511+00:00",
+      "sha256": "3b401c482239dcca76d68e1920883dd4cec197931ec71152c68e2f7f6734438d",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm"
+    },
+    {
+      "doc_id": "e2107afa-c63c-5e1c-a92c-5a1ef75f8ae9",
+      "filename": "CIK0001393052-0001393052-26-000014-veev-20260131.htm",
+      "retrieved_at": "2026-11-27T15:03:40.410442+00:00",
+      "sha256": "c6e21dc46893688959dbc1ef58a87d58240b26ca5fcae69e26e23fd93f7f2969",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm"
+    },
+    {
+      "doc_id": "576030ce-8c72-5746-a4c6-3d00d5712289",
+      "filename": "CIK0000860731-0000860731-26-000016-tyl-20251231.htm",
+      "retrieved_at": "2026-11-27T15:03:40.410442+00:00",
+      "sha256": "ea7e486ada77e0de5b08f0a3492f1a1dd94f482dc0db348869a1ac3e930e667b",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm"
+    }
+  ],
+  "facts_read": 71,
+  "filter": [
+    "revenue",
+    "ebitda",
+    "headcount"
+  ],
+  "filtered_workbook": "eval/reports/competitor-matrix-filtered.xlsx",
+  "missing_cells": 23,
+  "reference_min_competitors": 5,
+  "reference_ready": true,
+  "registry_version": 1,
+  "row_order": [
+    "INTUIT INC.",
+    "Workday, Inc.",
+    "Veeva Systems Inc.",
+    "Tyler Technologies, Inc.",
+    "The Sage Group plc"
+  ],
+  "run_at": "2026-11-27T15:15:44.874594+00:00",
+  "sorted_by": "revenue",
+  "sorted_order": [
+    "INTUIT INC.",
+    "Workday, Inc.",
+    "Veeva Systems Inc.",
+    "Tyler Technologies, Inc.",
+    "The Sage Group plc"
+  ],
+  "sourced_cells": 17,
+  "verify_problems": [],
+  "workbook": "eval/reports/competitor-matrix.xlsx"
+}

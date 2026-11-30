@@ -1,0 +1,83 @@
+{
+  "decision": "BENCHMARK \u00a716 D2, closed 2026-11-21",
+  "sector": "Enterprise B2B vertical SaaS",
+  "retrieved_at": "2026-11-21T12:52:41.967511+00:00",
+  "user_agent": "Integrals Technologies diligence research research@example.com",
+  "licence": {
+    "edgar": "SEC EDGAR public filing (public domain)",
+    "companies_house": "UK Companies House public register (Open Government Licence v3.0)"
+  },
+  "edgar": [
+    {
+      "company": "INTUIT",
+      "entity_name": "INTUIT INC.",
+      "cik": 896878,
+      "accession": "0000896878-26-000037",
+      "form": "10-K",
+      "filing_date": "2026-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000037/intu-20260731.htm",
+      "media_type": "text/html",
+      "file": "edgar/CIK0000896878-0000896878-26-000037-intu-20260731.htm",
+      "bytes": 2812664,
+      "sha256": "b2ec8eabfef57e376b61798ad0344a41fccc0c75597906c9ee05b94e56a28805",
+      "10k_count": 6
+    },
+    {
+      "company": "WORKDAY",
+      "entity_name": "Workday, Inc.",
+      "cik": 1327811,
+      "accession": "0001327811-26-000014",
+      "form": "10-K",
+      "filing_date": "2026-03-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm",
+      "media_type": "text/html",
+      "file": "edgar/CIK0001327811-0001327811-26-000014-wday-20260131.htm",
+      "bytes": 2198427,
+      "sha256": "3b401c482239dcca76d68e1920883dd4cec197931ec71152c68e2f7f6734438d",
+      "10k_count": 7
+    },
+    {
+      "company": "VEEVA",
+      "entity_name": "Veeva Systems Inc.",
+      "cik": 1393052,
+      "accession": "0001393052-26-000014",
+      "form": "10-K",
+      "filing_date": "2026-03-20",
+      "retrieved_at": "2026-11-27T15:03:40.410442+00:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000014/veev-20260131.htm",
+      "media_type": "text/html",
+      "file": "edgar/CIK0001393052-0001393052-26-000014-veev-20260131.htm",
+      "bytes": 2126572,
+      "sha256": "c6e21dc46893688959dbc1ef58a87d58240b26ca5fcae69e26e23fd93f7f2969",
+      "10k_count": 7
+    },
+    {
+      "company": "TYLER",
+      "entity_name": "Tyler Technologies, Inc.",
+      "cik": 860731,
+      "accession": "0000860731-26-000016",
+      "form": "10-K",
+      "filing_date": "2026-02-18",
+      "retrieved_at": "2026-11-27T15:03:40.410442+00:00",
+      "url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000016/tyl-20251231.htm",
+      "media_type": "text/html",
+      "file": "edgar/CIK0000860731-0000860731-26-000016-tyl-20251231.htm",
+      "bytes": 2212278,
+      "sha256": "ea7e486ada77e0de5b08f0a3492f1a1dd94f482dc0db348869a1ac3e930e667b",
+      "10k_count": 10
+    }
+  ],
+  "companies_house": {
+    "company": "Sage Group plc",
+    "company_number": "02231246",
+    "url": "https://find-and-update.company-information.service.gov.uk/company/02231246",
+    "file": "companies-house/02231246-AA-2026-02-17.pdf",
+    "bytes": 13925206,
+    "sha256": "d866a03df8893a621887b06f5757dfc9608567481f70c4c6874e4c553df3d210",
+    "accounts_document": "pulled from the public register",
+    "accounts_blocked": null,
+    "filing_date": "2026-02-17",
+    "form": "AA",
+    "document_url": "https://find-and-update.company-information.service.gov.uk/company/02231246/filing-history/MzUwNTE1MTkyOWFkaXF6a2N4/document?format=pdf&download=0"
+  }
+}

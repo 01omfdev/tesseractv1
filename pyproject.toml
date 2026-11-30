@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cddw"
+version = "0.1.0"
+description = "Source-linked CDD workbench"
+license = "LicenseRef-Proprietary"
+requires-python = ">=3.13"
+dependencies = [
+    "cryptography>=44,<51",
+    "openpyxl>=3.1,<4",
+    "pdfplumber>=0.11,<1",
+    "pg8000>=1.31.6",
+    "pydantic>=2.8,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "ruff>=0.6",
+    "mypy>=1.11",
+    "pip-licenses>=4.4",
+    "pypdf>=5,<7",
+    "reportlab>=4,<5",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cddw"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+files = ["src"]
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --import-mode=importlib"
+
+[dependency-groups]
+dev = [
+    "types-openpyxl>=3.1.5.20261017",
+]

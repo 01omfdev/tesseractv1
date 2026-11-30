@@ -1,0 +1,19 @@
+{
+  "doc_id": "a544e55c-c957-53c4-ad9a-8704f2e94ed1",
+  "sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+  "filename": "SAGE-AR-FY2025.pdf",
+  "media_type": "application/pdf",
+  "byte_size": 10922086,
+  "text_layer": {
+    "page_count": 268,
+    "pages_with_text": 264,
+    "total_chars": 972832,
+    "threshold_chars": 200
+  },
+  "language": null,
+  "source_url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/annual%20report/sage-annual-report-2025.pdf",
+  "retrieved_at": "2026-11-23T17:59:18Z",
+  "licence_class": "public",
+  "created_at": "2026-11-23T18:15:18.575038Z",
+  "created_by": "cddw-p1-19"
+}

@@ -1,0 +1,63 @@
+{
+  "note": "Page-addressable renditions acquired beside the D2 manifest. The filings of record named in manifest.json stay the source of truth; these issuer-published PDFs are used for page numbers and word boxes only.",
+  "documents": [
+    {
+      "file": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "entity": "Intuit Inc. (CIK 896878)",
+      "form": "10-K",
+      "fiscal_year_end": "2026-07-31",
+      "accession": "0000896878-26-000037",
+      "filed": "2026-09-09",
+      "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf",
+      "retrieved_at": "2026-11-21T16:50:34Z",
+      "retrieved_by": "founder",
+      "licence": "public company filing, issuer-published PDF",
+      "bytes": 2678826,
+      "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+      "page_count": 105,
+      "page_count_source": "pdfplumber",
+      "pages_with_text": 105,
+      "text_chars": 422159,
+      "relationship_to_manifest": "Intuit IR PDF of EDGAR accession 0000896878-26-000037; the SEC HTM in eval/source_ledger/d2/manifest.json is the filing of record.",
+      "pages_without_word_boxes": []
+    },
+    {
+      "file": "WDAY-10K-FY2026.pdf",
+      "entity": "Workday, Inc. (CIK 1327811)",
+      "form": "10-K",
+      "filed": "2026-03-06",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001327811/57152fd6-bbe2-4e5e-90c7-9ac274b55fff.pdf",
+      "retrieved_at": "2026-11-23T17:57:33Z",
+      "licence": "public company filing, issuer-published PDF",
+      "bytes": 1787928,
+      "sha256": "457cb4e2ba5d010618a04a02e737adf3ca3c8054713d7238aa42b439e32d2dec",
+      "page_count": 150,
+      "page_count_source": "pdfplumber",
+      "pages_with_text": 146,
+      "text_chars": 481384,
+      "pages_without_word_boxes": [
+        2
+      ],
+      "relationship_to_manifest": "PDF linked as '10-K ... pdf Format' on Workday's SEC filings page for the 2026-03-06 filing; EDGAR accession 0001327811-26-000014 carries only HTMs, so this IR rendition supplies page numbers.",
+      "retrieved_by": "agent"
+    },
+    {
+      "file": "SAGE-AR-FY2025.pdf",
+      "entity": "The Sage Group plc (company number 02231246)",
+      "form": "Annual Report and Accounts FY25",
+      "filed": "2026-02-17",
+      "url": "https://www.sage.com/investors/-/media/files/investors/documents/pdf/annual%20report/sage-annual-report-2025.pdf",
+      "retrieved_at": "2026-11-23T17:59:18Z",
+      "licence": "public company report, issuer-published PDF",
+      "bytes": 10922086,
+      "sha256": "21ffd95fa8b4419df6be46eeb9454488f81a5493c972374529caa31a7b87621b",
+      "page_count": 268,
+      "page_count_source": "pdfplumber",
+      "pages_with_text": 264,
+      "text_chars": 972832,
+      "pages_without_word_boxes": [],
+      "relationship_to_manifest": "Issuer-published Annual Report and Accounts for the year ended 30 September 2025. The Companies House filing of 2026-02-17 for the same year is a 268-page A4 image-only scan with a 0% text layer, so this issuer copy supplies page numbers and word boxes.",
+      "retrieved_by": "agent"
+    }
+  ]
+}

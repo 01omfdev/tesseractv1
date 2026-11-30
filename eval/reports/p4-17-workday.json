@@ -1,0 +1,112 @@
+{
+  "run_at": "2026-11-24T09:51:27.099493+00:00",
+  "company": "WORKDAY",
+  "entity_name": "Workday, Inc.",
+  "engagement_id": "160e84a0-7a5f-5866-82db-0731707edbd8",
+  "document_id": "157fdc1f-fcc1-5c21-a080-9cded34b7029",
+  "sha256": "3b401c482239dcca76d68e1920883dd4cec197931ec71152c68e2f7f6734438d",
+  "registry_version": 1,
+  "workbook": "eval\\reports\\workday-profile.xlsx",
+  "ledger_rows": 18,
+  "fiscal_periods": [
+    {
+      "year": 2024,
+      "period_start": "2023-02-01",
+      "period_end": "2024-01-31"
+    },
+    {
+      "year": 2025,
+      "period_start": "2024-02-01",
+      "period_end": "2025-01-31"
+    },
+    {
+      "year": 2026,
+      "period_start": "2025-02-01",
+      "period_end": "2026-01-31"
+    }
+  ],
+  "facts": [
+    {
+      "metric_id": "revenue",
+      "label": "Revenue",
+      "period_start": "2023-02-01",
+      "period_end": "2024-01-31",
+      "value": "7259000000",
+      "fact_id": "3e68f1e8-68a4-543b-8c59-ca87b62f020a"
+    },
+    {
+      "metric_id": "revenue",
+      "label": "Revenue",
+      "period_start": "2024-02-01",
+      "period_end": "2025-01-31",
+      "value": "8446000000",
+      "fact_id": "ceedefda-86cb-5cd4-979a-8c1230548cc0"
+    },
+    {
+      "metric_id": "revenue",
+      "label": "Revenue",
+      "period_start": "2025-02-01",
+      "period_end": "2026-01-31",
+      "value": "9552000000",
+      "fact_id": "274d4813-bc39-57dc-923c-6598c535c1a7"
+    },
+    {
+      "metric_id": "ebit",
+      "label": "Operating income",
+      "period_start": "2023-02-01",
+      "period_end": "2024-01-31",
+      "value": "183000000",
+      "fact_id": "b10ad7ae-4e5c-5ccf-967b-4515bbca1ca8"
+    },
+    {
+      "metric_id": "ebit",
+      "label": "Operating income",
+      "period_start": "2024-02-01",
+      "period_end": "2025-01-31",
+      "value": "415000000",
+      "fact_id": "46218f6d-700b-5265-9e8f-d81438ae3992"
+    },
+    {
+      "metric_id": "ebit",
+      "label": "Operating income",
+      "period_start": "2025-02-01",
+      "period_end": "2026-01-31",
+      "value": "721000000",
+      "fact_id": "82ca9a83-6e28-552d-81af-3d0d810150bd"
+    },
+    {
+      "metric_id": "net_income",
+      "label": "Net income",
+      "period_start": "2023-02-01",
+      "period_end": "2024-01-31",
+      "value": "1381000000",
+      "fact_id": "d580bd0d-c998-50b1-8df7-329ca93a2058"
+    },
+    {
+      "metric_id": "net_income",
+      "label": "Net income",
+      "period_start": "2024-02-01",
+      "period_end": "2025-01-31",
+      "value": "526000000",
+      "fact_id": "9c7a64a6-4187-5be1-bf91-034749845988"
+    },
+    {
+      "metric_id": "net_income",
+      "label": "Net income",
+      "period_start": "2025-02-01",
+      "period_end": "2026-01-31",
+      "value": "693000000",
+      "fact_id": "774b961c-0b21-5d33-890e-49ee0fea2541"
+    }
+  ],
+  "charts": [
+    "Revenue, FY2024-FY2026",
+    "EBIT & Net income / Revenue, FY2024-FY2026"
+  ],
+  "gate_defects": 0,
+  "comments": {
+    "resolved": 9,
+    "checked": 9
+  },
+  "result": "passed"
+}

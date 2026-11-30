@@ -1,0 +1,162 @@
+{
+  "run_at": "2026-11-22T16:37:54.813522+00:00",
+  "rendition": {
+    "file": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+    "entity": "Intuit Inc. (CIK 896878)",
+    "form": "10-K",
+    "fiscal_year_end": "2026-07-31",
+    "accession": "0000896878-26-000037",
+    "filed": "2026-09-09",
+    "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf",
+    "retrieved_at": "2026-11-21T16:50:34Z",
+    "retrieved_by": "founder",
+    "licence": "public company filing, Intuit IR rendition",
+    "bytes": 2678826,
+    "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+    "page_count": 105,
+    "page_count_source": "pdfplumber",
+    "pages_with_text": 105,
+    "text_chars": 422159,
+    "relationship_to_manifest": "Same accession as the HTM entry in eval/source_ledger/d2/manifest.json. The SEC HTM is the filing of record; sha256 differs because this is a distinct rendition."
+  },
+  "manifest": {
+    "doc_id": "1a5eaa25-1b6c-5040-9262-08f193d93eb6",
+    "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+    "page_count": 105
+  },
+  "index": "eval/source_ledger/d2/indices/4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160.json",
+  "registry_version": 1,
+  "facts": [
+    {
+      "label": "Capital expenditure FY2025",
+      "metric_id": "capex",
+      "period_start": "2024-08-01",
+      "period_end": "2025-07-31",
+      "instant": null,
+      "value": "84000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 60,
+      "quote": "Purchases of property and equipment (175) (84) (191)",
+      "char_start": 1464,
+      "char_end": 1516,
+      "bbox": {
+        "x0": 58.88,
+        "y0": 520.51,
+        "x1": 560.85,
+        "y1": 529.51
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "1da68791-b311-58ca-be0a-66383803bde9",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true,
+        "locator_resolves": null
+      },
+      "reconciliation": {
+        "rows": [
+          "-2363000000",
+          "320000000",
+          "864000000",
+          "-84000000",
+          "-40000000",
+          "-184000000",
+          "-3992000000",
+          "562000000",
+          "2706000000",
+          "-107000000"
+        ],
+        "computed_total": "-2318000000",
+        "stated_total": "-2318000000",
+        "tolerance": "0"
+      },
+      "conflicts": []
+    },
+    {
+      "label": "Capital expenditure FY2024",
+      "metric_id": "capex",
+      "period_start": "2023-08-01",
+      "period_end": "2024-07-31",
+      "instant": null,
+      "value": "191000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 60,
+      "quote": "Purchases of property and equipment (175) (84) (191)",
+      "char_start": 1464,
+      "char_end": 1516,
+      "bbox": {
+        "x0": 58.88,
+        "y0": 520.51,
+        "x1": 560.85,
+        "y1": 529.51
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "2660184a-53e4-5b5d-8b15-972d2e203aa7",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true,
+        "locator_resolves": null
+      },
+      "reconciliation": {
+        "rows": [
+          "-780000000",
+          "526000000",
+          "676000000",
+          "-191000000",
+          "-59000000",
+          "-83000000",
+          "-2538000000",
+          "234000000",
+          "2068000000",
+          "-80000000"
+        ],
+        "computed_total": "-227000000",
+        "stated_total": "-227000000",
+        "tolerance": "0"
+      },
+      "conflicts": []
+    },
+    {
+      "label": "Headcount at 2026-07-31",
+      "metric_id": "headcount",
+      "period_start": null,
+      "period_end": null,
+      "instant": "2026-07-31",
+      "value": "18600",
+      "unit": "count",
+      "scale": 1,
+      "currency": null,
+      "page": 12,
+      "quote": "As of July 31, 2026, we had approximately 18,600 employees in seven countries.",
+      "char_start": 5461,
+      "char_end": 5539,
+      "bbox": {
+        "x0": 49.5,
+        "y0": 704.55,
+        "x1": 552.79,
+        "y1": 724.35
+      },
+      "extraction_method": "text",
+      "extractor_version": "pdf-text-1",
+      "fact_id": "d5c88d38-2cff-5466-82d3-d5a459761bcb",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": null,
+        "locator_resolves": null
+      },
+      "reconciliation": null,
+      "conflicts": []
+    }
+  ]
+}

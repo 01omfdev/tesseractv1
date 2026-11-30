@@ -1,0 +1,84 @@
+{
+  "run_at": "2026-11-27T14:44:10.764771+00:00",
+  "command": "uv run python scripts/p6_throughput.py",
+  "scope": "D2 corpus: every PDF rendition indexed from scratch, every iXBRL filing parsed; one cold pass; no cached index; no database",
+  "machine": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.13.15",
+    "cpu_count": 4
+  },
+  "documents": [
+    {
+      "name": "02231246-company.html",
+      "rung": "ixbrl_parse",
+      "bytes": 36548,
+      "pages": 0,
+      "facts": 0,
+      "seconds": null
+    },
+    {
+      "name": "CIK0000896878-0000896878-26-000037-intu-20260731.htm",
+      "rung": "ixbrl_parse",
+      "bytes": 2812664,
+      "pages": 0,
+      "facts": 1390,
+      "seconds": 0.2226
+    },
+    {
+      "name": "CIK0001327811-0001327811-26-000014-wday-20260131.htm",
+      "rung": "ixbrl_parse",
+      "bytes": 2198427,
+      "pages": 0,
+      "facts": 1175,
+      "seconds": 0.1686
+    },
+    {
+      "name": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+      "rung": "page_index",
+      "bytes": 2678826,
+      "pages": 105,
+      "facts": 0,
+      "seconds": 32.7077
+    },
+    {
+      "name": "SAGE-AR-FY2025.pdf",
+      "rung": "page_index",
+      "bytes": 10922086,
+      "pages": 268,
+      "facts": 0,
+      "seconds": 84.663
+    },
+    {
+      "name": "WDAY-10K-FY2026.pdf",
+      "rung": "page_index",
+      "bytes": 1787928,
+      "pages": 150,
+      "facts": 0,
+      "seconds": 77.2448
+    }
+  ],
+  "refusals": [
+    {
+      "name": "02231246-company.html",
+      "rung": "ixbrl_parse",
+      "reason": "ixbrl_format_error"
+    }
+  ],
+  "totals": {
+    "pages": 523,
+    "facts": 2565,
+    "page_index_seconds": 194.6156,
+    "ixbrl_parse_seconds": 0.3912
+  },
+  "rates": {
+    "pages_per_hour": 9674.5,
+    "facts_per_hour": 23603461.8
+  },
+  "database_opened": false,
+  "wrote": {
+    "index": false,
+    "fact": false,
+    "action": false,
+    "journal": false
+  }
+}

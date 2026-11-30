@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "note": "B-E3 seeded defect corpus: 20 defects, four per flag kind, plus clean controls. Synthetic values only; no client data.",
+  "cutoff": "2025-06-30",
+  "created_at": "2026-11-21T09:00:00+00:00",
+  "client_id": "00000000-0000-0000-0000-000000000002",
+  "engagement_id": "00000000-0000-0000-0000-000000000003",
+  "documents": [
+    {
+      "key": "fresh_10k",
+      "filename": "fresh-10k.pdf",
+      "retrieved_at": "2025-07-15T10:00:00+00:00"
+    },
+    {
+      "key": "boundary_10k",
+      "filename": "boundary-10k.pdf",
+      "retrieved_at": "2025-06-30T10:00:00+00:00"
+    },
+    {
+      "key": "stale_2025",
+      "filename": "stale-2025.pdf",
+      "retrieved_at": "2025-01-10T10:00:00+00:00"
+    },
+    {
+      "key": "stale_2024",
+      "filename": "stale-2024.pdf",
+      "retrieved_at": "2024-11-20T10:00:00+00:00"
+    }
+  ],
+  "missing_manifests": ["missing_manifest"],
+  "facts": [
+    {"key": "n1_sales", "entity": "n1", "metric_id": "revenue", "value": "1100", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "n2_sales", "entity": "n2", "metric_id": "revenue", "value": "900", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "n3_churn", "entity": "n3", "metric_id": "churn", "value": "58", "unit": "percent", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "n4_market", "entity": "n4", "metric_id": "market_size", "value": "4000000000", "unit": "currency", "currency": "USD", "basis": "estimate", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+
+    {"key": "m1_a", "entity": "m1", "metric_id": "revenue", "value": "600", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m1_b", "entity": "m1", "metric_id": "revenue", "value": "500", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m1_total", "entity": "m1", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m2_start", "entity": "m2", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m2_end", "entity": "m2", "metric_id": "revenue", "value": "1200", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m2_rate", "entity": "m2", "metric_id": "churn", "value": "25", "unit": "percent", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m3_start", "entity": "m3", "metric_id": "revenue", "value": "100", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2020-01-01", "period_end": "2020-12-31"},
+    {"key": "m3_end", "entity": "m3", "metric_id": "revenue", "value": "200", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2023-01-01", "period_end": "2023-12-31"},
+    {"key": "m3_rate", "entity": "m3", "metric_id": "churn", "value": "20", "unit": "percent", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2023-01-01", "period_end": "2023-12-31"},
+    {"key": "m4_a", "entity": "m4", "metric_id": "headcount_average", "value": "120", "unit": "count", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m4_b", "entity": "m4", "metric_id": "headcount_average", "value": "110", "unit": "count", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m4_c", "entity": "m4", "metric_id": "headcount_average", "value": "80", "unit": "count", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "m4_claimed", "entity": "m4", "metric_id": "headcount_average", "value": "300", "unit": "count", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+
+    {"key": "i1_left", "entity": "i1", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "i1_right", "entity": "i1", "metric_id": "revenue", "value": "1200", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "i2_usd", "entity": "i2", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "i2_eur", "entity": "i2", "metric_id": "revenue", "value": "1200", "unit": "currency", "currency": "EUR", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "i3_low", "entity": "i3", "metric_id": "market_size", "value": "1000000000", "unit": "currency", "currency": "USD", "basis": "estimate", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "i3_high", "entity": "i3", "metric_id": "market_size", "value": "1500000000", "unit": "currency", "currency": "USD", "basis": "estimate", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "i4_left", "entity": "i4", "metric_id": "headcount_average", "value": "420", "unit": "count", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "i4_right", "entity": "i4", "metric_id": "headcount_average", "value": "380", "unit": "count", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+
+    {"key": "s1_sales", "entity": "s1", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "stale_2025", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "s2_sales", "entity": "s2", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "stale_2025", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "s2_cost", "entity": "s2", "metric_id": "ebit", "value": "200", "unit": "currency", "currency": "USD", "basis": "reported", "document": "stale_2024", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "s3_sales", "entity": "s3", "metric_id": "revenue", "value": "450", "unit": "currency", "currency": "USD", "basis": "reported", "document": "missing_manifest", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "s4_sales", "entity": "s4", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "s4_cost", "entity": "s4", "metric_id": "ebit", "value": "200", "unit": "currency", "currency": "USD", "basis": "reported", "document": "stale_2024", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+
+    {"key": "c1_sales", "entity": "c1", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c2_sales", "entity": "c2", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c3_churn", "entity": "c3", "metric_id": "churn", "value": "58", "unit": "percent", "currency": null, "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c4_a", "entity": "c4", "metric_id": "revenue", "value": "600", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c4_b", "entity": "c4", "metric_id": "revenue", "value": "400", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c4_total", "entity": "c4", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c5_sales", "entity": "c5", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c6_sales", "entity": "c6", "metric_id": "revenue", "value": "1000", "unit": "currency", "currency": "USD", "basis": "reported", "document": "boundary_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c7_low", "entity": "c7", "metric_id": "market_size", "value": "1000000000", "unit": "currency", "currency": "USD", "basis": "estimate", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c7_high", "entity": "c7", "metric_id": "market_size", "value": "1200000000", "unit": "currency", "currency": "USD", "basis": "estimate", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"},
+    {"key": "c8_market", "entity": "c8", "metric_id": "market_size", "value": "1000000000", "unit": "currency", "currency": "USD", "basis": "estimate", "document": "fresh_10k", "period_start": "2024-01-01", "period_end": "2024-12-31"}
+  ],
+  "claims": [
+    {"key": "u1_claim", "section_id": "executive_summary", "assertion": "The company holds a leading position in its core verticals.", "facts": []},
+    {"key": "u2_claim", "section_id": "market_overview", "assertion": "Pricing pressure is intensifying across the segment.", "facts": []},
+    {"key": "u3_claim", "section_id": "competitive_position", "assertion": "Customers report high switching costs after onboarding.", "facts": []},
+    {"key": "u4_claim", "section_id": "risks", "assertion": "Regulatory scrutiny of data practices is increasing.", "facts": []},
+
+    {"key": "n1_claim", "section_id": "revenue_analysis", "assertion": "Revenue reached 1250 in fiscal 2024.", "facts": ["n1_sales"]},
+    {"key": "n2_claim", "section_id": "market_overview", "assertion": "The top ten customers account for 42% of revenue.", "facts": ["n2_sales"]},
+    {"key": "n3_claim", "section_id": "revenue_analysis", "assertion": "Churn expanded to 61% in the year.", "facts": ["n3_churn"]},
+    {"key": "n4_claim", "section_id": "market_overview", "assertion": "The addressable market is worth $4.8 billion.", "facts": ["n4_market"]},
+
+    {"key": "m1_claim", "section_id": "revenue_analysis", "assertion": "The two segments contributed 600 and 500 for a combined 1000 in revenue.", "facts": ["m1_a", "m1_b", "m1_total"], "math": [{"kind": "sum", "facts": ["m1_a", "m1_b"], "stated": "1000", "tolerance": "0"}]},
+    {"key": "m2_claim", "section_id": "revenue_analysis", "assertion": "Revenue rose 25% to 1200 from 1000.", "facts": ["m2_start", "m2_end", "m2_rate"], "math": [{"kind": "percent_change", "facts": ["m2_start", "m2_end"], "stated": "25", "tolerance": "0.5"}]},
+    {"key": "m3_claim", "section_id": "revenue_analysis", "assertion": "Revenue compounded at 20% from 100 to 200 over three years.", "facts": ["m3_start", "m3_end", "m3_rate"], "math": [{"kind": "cagr", "facts": ["m3_start", "m3_end"], "stated": "20", "tolerance": "0.5", "periods": 3}]},
+    {"key": "m4_claim", "section_id": "revenue_analysis", "assertion": "Headcount averaged 120, 110 and 80 across the units, totalling 300.", "facts": ["m4_a", "m4_b", "m4_c", "m4_claimed"], "math": [{"kind": "sum", "facts": ["m4_a", "m4_b", "m4_c"], "stated": "300", "tolerance": "0"}]},
+
+    {"key": "i1_left_claim", "section_id": "executive_summary", "assertion": "Revenue reached 1000 for the fiscal year.", "facts": ["i1_left"]},
+    {"key": "i1_right_claim", "section_id": "market_overview", "assertion": "Revenue reached 1200 in fiscal 2024.", "facts": ["i1_right"]},
+    {"key": "i2_usd_claim", "section_id": "executive_summary", "assertion": "Revenue reached $1,000 in fiscal 2024.", "facts": ["i2_usd"]},
+    {"key": "i2_eur_claim", "section_id": "revenue_analysis", "assertion": "Revenue reached \u20ac1,200 in fiscal 2024.", "facts": ["i2_eur"]},
+    {"key": "i3_low_claim", "section_id": "executive_summary", "assertion": "The market was valued at $1.0 billion in 2024.", "facts": ["i3_low"]},
+    {"key": "i3_high_claim", "section_id": "market_overview", "assertion": "The market was worth $1.5 billion in 2024.", "facts": ["i3_high"]},
+    {"key": "i4_left_claim", "section_id": "executive_summary", "assertion": "Average headcount was 420.", "facts": ["i4_left"]},
+    {"key": "i4_right_claim", "section_id": "risks", "assertion": "Average headcount was 380.", "facts": ["i4_right"]},
+
+    {"key": "s1_claim", "section_id": "revenue_analysis", "assertion": "Revenue reached 1000 in fiscal 2024.", "facts": ["s1_sales"]},
+    {"key": "s2_claim", "section_id": "market_overview", "assertion": "Operating costs and revenue are reported in the filings.", "facts": ["s2_sales", "s2_cost"]},
+    {"key": "s3_claim", "section_id": "competitive_position", "assertion": "The segment contributed 450 in revenue.", "facts": ["s3_sales"]},
+    {"key": "s4_claim", "section_id": "risks", "assertion": "Revenue reached 1000 in fiscal 2024.", "facts": ["s4_sales", "s4_cost"]},
+
+    {"key": "c1_claim", "section_id": "executive_summary", "assertion": "The company operates primarily in vertical software.", "facts": ["c1_sales"]},
+    {"key": "c2_claim", "section_id": "market_overview", "assertion": "Revenue reached 1000 in fiscal 2024.", "facts": ["c2_sales"]},
+    {"key": "c3_claim", "section_id": "revenue_analysis", "assertion": "Churn reached 58%.", "facts": ["c3_churn"]},
+    {"key": "c4_claim", "section_id": "executive_summary", "assertion": "The segments combined to 1000 in revenue.", "facts": ["c4_a", "c4_b", "c4_total"], "math": [{"kind": "sum", "facts": ["c4_a", "c4_b"], "stated": "1000", "tolerance": "0"}]},
+    {"key": "c5_exec_claim", "section_id": "executive_summary", "assertion": "Revenue reached 1000 in fiscal 2024.", "facts": ["c5_sales"]},
+    {"key": "c5_market_claim", "section_id": "market_overview", "assertion": "Revenue remained at 1000 in fiscal 2024.", "facts": ["c5_sales"]},
+    {"key": "c6_claim", "section_id": "risks", "assertion": "Revenue held at 1000 in fiscal 2024.", "facts": ["c6_sales"]},
+    {"key": "c7_low_claim", "section_id": "executive_summary", "assertion": "The market was worth $1.0 billion in 2024.", "facts": ["c7_low"]},
+    {"key": "c7_high_claim", "section_id": "market_overview", "assertion": "The market was worth $1.2 billion in 2024.", "facts": ["c7_high"]},
+    {"key": "c8_claim", "section_id": "executive_summary", "assertion": "The 2024 market was resilient.", "facts": ["c8_market"]}
+  ],
+  "defects": [
+    {"id": "D01", "kind": "unsupported_claim", "severity": "critical", "claims": ["u1_claim"], "note": "No fact is linked in the executive summary."},
+    {"id": "D02", "kind": "unsupported_claim", "severity": "critical", "claims": ["u2_claim"], "note": "A market claim with nothing behind it."},
+    {"id": "D03", "kind": "unsupported_claim", "severity": "critical", "claims": ["u3_claim"], "note": "A customer claim with nothing behind it."},
+    {"id": "D04", "kind": "unsupported_claim", "severity": "critical", "claims": ["u4_claim"], "note": "A risk claim with nothing behind it."},
+
+    {"id": "D05", "kind": "number_without_source", "severity": "critical", "claims": ["n1_claim"], "token": "1250", "note": "The sentence states 1250; the linked fact is 1100."},
+    {"id": "D06", "kind": "number_without_source", "severity": "critical", "claims": ["n2_claim"], "token": "42%", "note": "A percentage with no percentage fact."},
+    {"id": "D07", "kind": "number_without_source", "severity": "critical", "claims": ["n3_claim"], "token": "61%", "note": "The sentence states 61%; the linked fact is 58%."},
+    {"id": "D08", "kind": "number_without_source", "severity": "critical", "claims": ["n4_claim"], "token": "$4.8 billion", "note": "A scaled money figure the linked 4bn fact cannot support."},
+
+    {"id": "D09", "kind": "math_does_not_reconcile", "severity": "critical", "claims": ["m1_claim"], "assertion_index": 0, "note": "600 + 500 does not equal the stated 1000."},
+    {"id": "D10", "kind": "math_does_not_reconcile", "severity": "critical", "claims": ["m2_claim"], "assertion_index": 0, "note": "1000 to 1200 is 20 points, not the stated 25."},
+    {"id": "D11", "kind": "math_does_not_reconcile", "severity": "critical", "claims": ["m3_claim"], "assertion_index": 0, "note": "100 to 200 over three periods is about 26 points, not 20."},
+    {"id": "D12", "kind": "math_does_not_reconcile", "severity": "critical", "claims": ["m4_claim"], "assertion_index": 0, "note": "120 + 110 + 80 equals 310, not the stated 300."},
+
+    {"id": "D13", "kind": "inconsistent_figures", "severity": "critical", "claims": ["i1_left_claim", "i1_right_claim"], "note": "Revenue 1000 and 1200 in one series across two sections."},
+    {"id": "D14", "kind": "inconsistent_figures", "severity": "critical", "claims": ["i2_usd_claim", "i2_eur_claim"], "note": "One series reported in USD and EUR."},
+    {"id": "D15", "kind": "inconsistent_figures", "severity": "critical", "claims": ["i3_low_claim", "i3_high_claim"], "note": "Market size 1.0bn and 1.5bn differ beyond the metric's 30% tolerance."},
+    {"id": "D16", "kind": "inconsistent_figures", "severity": "critical", "claims": ["i4_left_claim", "i4_right_claim"], "note": "Headcount 420 and 380 in one series across two sections."},
+
+    {"id": "D17", "kind": "stale_source", "severity": "warning", "claims": ["s1_claim"], "documents": ["stale_2025"], "note": "The only source was retrieved before the cutoff."},
+    {"id": "D18", "kind": "stale_source", "severity": "warning", "claims": ["s2_claim"], "documents": ["stale_2025", "stale_2024"], "note": "Both cited sources predate the cutoff."},
+    {"id": "D19", "kind": "stale_source", "severity": "warning", "claims": ["s3_claim"], "documents": ["missing_manifest"], "note": "The cited document has no manifest, so freshness cannot be checked."},
+    {"id": "D20", "kind": "stale_source", "severity": "warning", "claims": ["s4_claim"], "documents": ["stale_2024"], "note": "One fresh and one stale source; only the stale one is flagged."}
+  ],
+  "clean": [
+    {"claims": ["c1_claim"], "note": "Sourced qualitative claim with no figures."},
+    {"claims": ["c2_claim"], "note": "A figure supported by its linked fact."},
+    {"claims": ["c3_claim"], "note": "A percentage supported by a percentage fact."},
+    {"claims": ["c4_claim"], "note": "A sum that re-derives: 600 + 400 = 1000."},
+    {"claims": ["c5_exec_claim", "c5_market_claim"], "note": "Two sections citing the same fact agree."},
+    {"claims": ["c6_claim"], "note": "A source retrieved exactly on the cutoff is fresh."},
+    {"claims": ["c7_low_claim", "c7_high_claim"], "note": "A 20% difference inside the metric's 30% tolerance."},
+    {"claims": ["c8_claim"], "note": "A bare year is a label, not a figure."}
+  ]
+}

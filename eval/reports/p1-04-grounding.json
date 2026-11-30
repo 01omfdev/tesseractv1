@@ -1,0 +1,77 @@
+{
+  "checks": {
+    "bbox_contains_first_and_last_token": true,
+    "idempotent": true,
+    "quote_at_offsets": true,
+    "saved_index_agrees": true,
+    "verifier_passed": true
+  },
+  "database_opened": false,
+  "document": {
+    "doc_id": "1a5eaa25-1b6c-5040-9262-08f193d93eb6",
+    "filename": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+    "page": 12,
+    "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+    "source_url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf"
+  },
+  "grounded": {
+    "bbox": {
+      "x0": 75.16,
+      "x1": 306.0,
+      "y0": 704.55,
+      "y1": 724.35
+    },
+    "char_end": 5539,
+    "char_start": 5461,
+    "entity": "Intuit Inc.",
+    "line_bands": [
+      {
+        "x0": 295.83,
+        "x1": 552.79,
+        "y0": 704.55,
+        "y1": 713.55
+      },
+      {
+        "x0": 49.5,
+        "x1": 114.64,
+        "y0": 715.35,
+        "y1": 724.35
+      }
+    ],
+    "metric": "headcount",
+    "occurrence": 0,
+    "period": "2026-07-31",
+    "quote": "As of July 31, 2026, we had approximately 18,600 employees in seven countries."
+  },
+  "model": {
+    "note": "a fake callable returned the published sentence; no socket opened",
+    "stand_in": true,
+    "weights_present": false
+  },
+  "refusals": [
+    {
+      "code": "quote_not_found",
+      "detail": "the quote is not on page 12",
+      "expected": "quote_not_found",
+      "probe": "a sentence absent from the page"
+    },
+    {
+      "code": "model_proposed_value",
+      "detail": "the model proposed a value; values come from the parser, not the model",
+      "expected": "model_proposed_value",
+      "probe": "the model also returned a value"
+    },
+    {
+      "code": "quote_ambiguous",
+      "detail": "the quote occurs 3 times on page 12; an occurrence index is required",
+      "expected": "quote_ambiguous",
+      "probe": "the quote occurs more than once"
+    }
+  ],
+  "run_at": "2026-11-27T06:17:50.948741+00:00",
+  "wrote": {
+    "action": false,
+    "fact": false,
+    "journal": false
+  }
+}

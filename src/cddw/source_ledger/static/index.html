@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Source Ledger</title>
+<style>
+  :root { --ink:#1d2330; --muted:#5d6b7f; --line:#d9dee7; --bg:#f6f7f9; --accent:#1f5fbf; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 "Segoe UI", system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; align-items:baseline; gap:12px; padding:14px 20px; border-bottom:1px solid var(--line); background:#fff; }
+  header h1 { font-size:16px; margin:0; letter-spacing:.2px; }
+  header span { color:var(--muted); font-size:12px; }
+  main { display:grid; grid-template-columns: minmax(0,1fr) minmax(380px, 46vw); height: calc(100vh - 52px); }
+  #list { overflow:auto; border-right:1px solid var(--line); }
+  #tools { padding:10px 16px; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:2; }
+  #tools input { width:100%; padding:6px 8px; border:1px solid var(--line); border-radius:4px; font:inherit; }
+  table { width:100%; border-collapse:collapse; }
+  th,td { text-align:left; padding:7px 12px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { font-size:11px; text-transform:uppercase; letter-spacing:.6px; color:var(--muted); background:#fff; position:sticky; top:49px; }
+  tbody tr { cursor:pointer; }
+  tbody tr:hover { background:#eef3fb; }
+  tbody tr.selected { background:#e3ecfa; }
+  td.num { font-variant-numeric: tabular-nums; }
+  td.period { color:var(--muted); }
+  .badge { display:inline-block; padding:1px 7px; border-radius:9px; font-size:11px; border:1px solid var(--line); background:#fff; }
+  .badge[data-status="verified"] { border-color:#9cc0ee; color:#14508f; }
+  .badge[data-status="approved"] { border-color:#8fc9a4; color:#1c6b34; }
+  .badge[data-status="overridden"] { border-color:#c3a5e0; color:#5b2b8a; }
+  .badge[data-status="rejected"] { border-color:#e0a5a5; color:#8a2222; }
+  .badge[data-status="superseded"] { color:#7a8598; text-decoration:line-through; }
+  #drawer { overflow:auto; background:#fff; padding:18px 20px 40px; }
+  #drawer h2 { margin:0 0 2px; font-size:17px; }
+  #drawer .sub { color:var(--muted); margin-bottom:14px; }
+  blockquote { margin:0 0 14px; padding:10px 12px; border-left:3px solid var(--accent); background:#f4f7fd; font-size:14px; }
+  .meta { display:grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap:6px 16px; margin-bottom:14px; font-size:12px; }
+  .meta dt { color:var(--muted); }
+  .meta dd { margin:0; overflow-wrap:anywhere; }
+  #page-wrap { position:relative; border:1px solid var(--line); display:inline-block; max-width:100%; }
+  #page-wrap img { display:block; width:100%; height:auto; }
+  #d-box { position:absolute; border:2px solid #d64545; background:rgba(214,69,69,.14); pointer-events:none; }
+  #page-note { color:var(--muted); font-size:12px; }
+  .flags { margin-top:12px; font-size:12px; color:var(--muted); }
+  .flags span { margin-right:12px; }
+  .flags .ok { color:#1c6b34; }
+  .flags .no { color:#8a2222; }
+  #empty { color:var(--muted); padding:24px; }
+</style>
+</head>
+<body>
+<header><h1>Source Ledger</h1><span id="count"></span></header>
+<main>
+  <section id="list">
+    <div id="tools"><input id="filter" type="search" placeholder="Filter by metric, status or entity"></div>
+    <table>
+      <thead><tr><th>Metric</th><th>Value</th><th>Period</th><th>Status</th><th>Evidence</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div id="empty">No facts match.</div>
+  </section>
+  <aside id="drawer"><div id="empty">Select a fact to see its evidence.</div></aside>
+</main>
+<script>
+const SUFFIX = { "1": "", "1000": "k", "1000000": "mn", "1000000000": "bn" };
+
+function fmtValue(f) {
+  const n = Number(f.value) / Number(f.scale);
+  const body = n.toLocaleString("en-GB", { maximumFractionDigits: 3 });
+  const suffix = SUFFIX[String(f.scale)] ?? "";
+  if (f.unit === "currency") return (f.currency || "") + " " + body + suffix;
+  if (f.unit === "percent") return body + " pp";
+  if (f.unit === "days") return body + " days";
+  return body + suffix;
+}
+
+function fmtPeriod(f) {
+  if (f.instant) return "as at " + f.instant;
+  return f.period_start + " to " + f.period_end;
+}
+
+function evidenceCount(f) {
+  if (f.extraction_method === "xbrl") return f.verified_locator_resolves === true ? "locator" : "none";
+  let n = (f.verified_quote_on_page === true ? 1 : 0) + (f.verified_bbox_contains === true ? 1 : 0);
+  if (f.extraction_method === "table") n += f.verified_table_reconciles === true ? 1 : 0;
+  return n + "/" + (f.extraction_method === "table" ? 3 : 2);
+}
+
+function el(tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+let facts = [];
+let selected = null;
+
+async function load() {
+  const response = await fetch("/facts");
+  if (!response.ok) {
+    document.getElementById("empty").textContent = "Could not load facts: " + response.status;
+    return;
+  }
+  facts = (await response.json()).facts;
+  document.getElementById("count").textContent = facts.length + " facts";
+  renderRows();
+}
+
+function renderRows() {
+  const term = document.getElementById("filter").value.trim().toLowerCase();
+  const rows = document.getElementById("rows");
+  rows.replaceChildren();
+  const shown = facts.filter(f =>
+    !term || (f.metric_id + " " + f.status + " " + f.entity_id).toLowerCase().includes(term));
+  for (const f of shown) {
+    const tr = el("tr");
+    tr.dataset.id = f.fact_id;
+    if (selected && selected.fact_id === f.fact_id) tr.classList.add("selected");
+    tr.append(el("td", "", f.metric_id), el("td", "num", fmtValue(f)),
+              el("td", "period", fmtPeriod(f)));
+    const status = el("td"); const badge = el("span", "badge", f.status);
+    badge.dataset.status = f.status; status.append(badge); tr.append(status);
+    tr.append(el("td", "period", evidenceCount(f)));
+    tr.addEventListener("click", () => show(f));
+    rows.append(tr);
+  }
+  document.getElementById("empty").hidden = shown.length > 0;
+}
+
+function show(f) {
+  selected = f;
+  renderRows();
+  const drawer = document.getElementById("drawer");
+  drawer.replaceChildren();
+  drawer.append(el("h2", "", f.metric_id));
+  drawer.append(el("div", "sub", fmtValue(f) + "  -  " + fmtPeriod(f)));
+
+  const quote = el("blockquote", "", f.quote || "(no quoted text; locator: " + (f.source_locator || "none") + ")");
+  drawer.append(quote);
+
+  const meta = el("dl", "meta");
+  const items = [
+    ["Fact", f.fact_id],
+    ["Document", f.source_doc_id],
+    ["Page", f.source_page ?? "-"],
+    ["Method", f.extraction_method],
+    ["Extractor", f.extractor_version],
+    ["Created", f.created_at + " by " + f.created_by],
+    ["Supersedes", f.supersedes_fact_id || "-"],
+  ];
+  for (const [k, v] of items) { meta.append(el("dt", "", k), el("dd", "", String(v))); }
+  drawer.append(meta);
+
+  const note = el("div", "", "");
+  note.id = "page-note";
+  const wrap = el("div", "");
+  wrap.id = "page-wrap";
+  wrap.hidden = true;
+  const img = el("img", "");
+  img.id = "d-page";
+  const box = el("div", "");
+  box.id = "d-box";
+  box.hidden = true;
+  wrap.append(img, box);
+  drawer.append(note, wrap);
+
+  const flags = el("div", "flags");
+  const marks = [
+    ["quote", f.verified_quote_on_page],
+    ["bbox", f.verified_bbox_contains],
+    ["table", f.verified_table_reconciles],
+    ["locator", f.verified_locator_resolves],
+  ].filter(([, value]) => value !== null && value !== undefined);
+  if (!marks.length) flags.append(el("span", "", "No verification flags recorded."));
+  for (const [name, value] of marks) {
+    flags.append(el("span", value ? "ok" : "no", (value ? "ok " : "failed ") + name));
+  }
+  drawer.append(flags);
+
+  if (!f.source_page) {
+    note.textContent = "No page evidence for this extraction method.";
+    return;
+  }
+  loadPage(f, note, wrap, img, box);
+}
+
+async function loadPage(f, note, wrap, img, box) {
+  note.textContent = "Loading page...";
+  const metaUrl = `/documents/${f.source_doc_id}/pages/${f.source_page}.json`;
+  const response = await fetch(metaUrl);
+  if (!response.ok) {
+    note.textContent = "Page image not served (" + response.status + "). Restart the server with --document <pdf>.";
+    return;
+  }
+  const meta = await response.json();
+  const w = meta.width, h = meta.height;
+  img.onload = () => {
+    box.style.left = (f.bbox.x0 / w * 100) + "%";
+    box.style.top = (f.bbox.y0 / h * 100) + "%";
+    box.style.width = ((f.bbox.x1 - f.bbox.x0) / w * 100) + "%";
+    box.style.height = ((f.bbox.y1 - f.bbox.y0) / h * 100) + "%";
+    box.hidden = false;
+    note.textContent = "";
+  };
+  img.onerror = () => { note.textContent = "Page image failed to load."; };
+  wrap.hidden = false;
+  img.src = meta.image;
+}
+
+document.getElementById("filter").addEventListener("input", renderRows);
+load();
+</script>
+</body>
+</html>

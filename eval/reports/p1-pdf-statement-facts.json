@@ -1,0 +1,409 @@
+{
+  "run_at": "2026-11-22T16:38:55.185450+00:00",
+  "rendition": {
+    "file": "INTU-10K-FY2026-0000896878-26-000037.pdf",
+    "entity": "Intuit Inc. (CIK 896878)",
+    "form": "10-K",
+    "fiscal_year_end": "2026-07-31",
+    "accession": "0000896878-26-000037",
+    "filed": "2026-09-09",
+    "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf",
+    "retrieved_at": "2026-11-21T16:50:34Z",
+    "retrieved_by": "founder",
+    "licence": "public company filing, Intuit IR rendition",
+    "bytes": 2678826,
+    "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+    "page_count": 105,
+    "page_count_source": "pdfplumber",
+    "pages_with_text": 105,
+    "text_chars": 422159,
+    "relationship_to_manifest": "Same accession as the HTM entry in eval/source_ledger/d2/manifest.json. The SEC HTM is the filing of record; sha256 differs because this is a distinct rendition."
+  },
+  "manifest": {
+    "doc_id": "1a5eaa25-1b6c-5040-9262-08f193d93eb6",
+    "sha256": "4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160",
+    "page_count": 105
+  },
+  "index": "eval/source_ledger/d2/indices/4472967627eca8e461bfdf03a9fed66c394035af2361beb5d07ff4a6c0ef8160.json",
+  "registry_version": 1,
+  "facts": [
+    {
+      "metric_id": "revenue",
+      "period_start": "2025-08-01",
+      "period_end": "2026-07-31",
+      "value": "21448000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Total net revenue 21,448 18,831 16,285",
+      "char_start": 236,
+      "char_end": 274,
+      "bbox": {
+        "x0": 70.13,
+        "y0": 150.76,
+        "x1": 558.52,
+        "y1": 159.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "b3f2084b-9b0b-5770-bc3c-b7963ecfd3e7",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "18911000000",
+          "2537000000"
+        ],
+        "computed_total": "21448000000",
+        "stated_total": "21448000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "ebit",
+      "period_start": "2025-08-01",
+      "period_end": "2026-07-31",
+      "value": "5884000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Operating income 5,884 4,923 3,630",
+      "char_start": 705,
+      "char_end": 739,
+      "bbox": {
+        "x0": 70.13,
+        "y0": 330.76,
+        "x1": 558.52,
+        "y1": 339.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "5f584027-0550-5077-81c3-e3ede5411afd",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "21448000000",
+          "-15564000000"
+        ],
+        "computed_total": "5884000000",
+        "stated_total": "5884000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "net_income",
+      "period_start": "2025-08-01",
+      "period_end": "2026-07-31",
+      "value": "4566000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Net income $ 4,566 $ 3,869 $ 2,963",
+      "char_start": 898,
+      "char_end": 932,
+      "bbox": {
+        "x0": 52.13,
+        "y0": 405.76,
+        "x1": 558.52,
+        "y1": 414.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "b5f0a8b6-3ba0-5dce-a414-a69c3f722cb2",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "6017000000",
+          "-1451000000"
+        ],
+        "computed_total": "4566000000",
+        "stated_total": "4566000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "revenue",
+      "period_start": "2024-08-01",
+      "period_end": "2025-07-31",
+      "value": "18831000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Total net revenue 21,448 18,831 16,285",
+      "char_start": 236,
+      "char_end": 274,
+      "bbox": {
+        "x0": 70.13,
+        "y0": 150.76,
+        "x1": 558.52,
+        "y1": 159.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "db6c84e2-5fbe-54d5-8689-d6d0d83e644f",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "16400000000",
+          "2431000000"
+        ],
+        "computed_total": "18831000000",
+        "stated_total": "18831000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "ebit",
+      "period_start": "2024-08-01",
+      "period_end": "2025-07-31",
+      "value": "4923000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Operating income 5,884 4,923 3,630",
+      "char_start": 705,
+      "char_end": 739,
+      "bbox": {
+        "x0": 70.13,
+        "y0": 330.76,
+        "x1": 558.52,
+        "y1": 339.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "597d6f2a-52cd-59f0-81f2-2f9572940990",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "18831000000",
+          "-13908000000"
+        ],
+        "computed_total": "4923000000",
+        "stated_total": "4923000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "net_income",
+      "period_start": "2024-08-01",
+      "period_end": "2025-07-31",
+      "value": "3869000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Net income $ 4,566 $ 3,869 $ 2,963",
+      "char_start": 898,
+      "char_end": 932,
+      "bbox": {
+        "x0": 52.13,
+        "y0": 405.76,
+        "x1": 558.52,
+        "y1": 414.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "a7b18cc1-6690-57f0-a61e-f1f96314433c",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "4834000000",
+          "-965000000"
+        ],
+        "computed_total": "3869000000",
+        "stated_total": "3869000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "revenue",
+      "period_start": "2023-08-01",
+      "period_end": "2024-07-31",
+      "value": "16285000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Total net revenue 21,448 18,831 16,285",
+      "char_start": 236,
+      "char_end": 274,
+      "bbox": {
+        "x0": 70.13,
+        "y0": 150.76,
+        "x1": 558.52,
+        "y1": 159.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "ecf289b4-d939-5e6b-b0f8-b979d1eb5748",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "13861000000",
+          "2424000000"
+        ],
+        "computed_total": "16285000000",
+        "stated_total": "16285000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "ebit",
+      "period_start": "2023-08-01",
+      "period_end": "2024-07-31",
+      "value": "3630000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Operating income 5,884 4,923 3,630",
+      "char_start": 705,
+      "char_end": 739,
+      "bbox": {
+        "x0": 70.13,
+        "y0": 330.76,
+        "x1": 558.52,
+        "y1": 339.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "e8c88691-5f19-527c-ba77-c0a38eda06ac",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "16285000000",
+          "-12655000000"
+        ],
+        "computed_total": "3630000000",
+        "stated_total": "3630000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "net_income",
+      "period_start": "2023-08-01",
+      "period_end": "2024-07-31",
+      "value": "2963000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 56,
+      "quote": "Net income $ 4,566 $ 3,869 $ 2,963",
+      "char_start": 898,
+      "char_end": 932,
+      "bbox": {
+        "x0": 52.13,
+        "y0": 405.76,
+        "x1": 558.52,
+        "y1": 414.76
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "a8ce3eb6-6591-5560-8c9d-80e90dca8d39",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "3550000000",
+          "-587000000"
+        ],
+        "computed_total": "2963000000",
+        "stated_total": "2963000000",
+        "tolerance": "0"
+      }
+    },
+    {
+      "metric_id": "capex",
+      "period_start": "2025-08-01",
+      "period_end": "2026-07-31",
+      "value": "175000000",
+      "unit": "currency",
+      "scale": 1000000,
+      "currency": "USD",
+      "page": 60,
+      "quote": "Purchases of property and equipment (175) (84) (191)",
+      "char_start": 1464,
+      "char_end": 1516,
+      "bbox": {
+        "x0": 58.88,
+        "y0": 520.51,
+        "x1": 560.85,
+        "y1": 529.51
+      },
+      "extraction_method": "table",
+      "extractor_version": "pdf-table-1",
+      "fact_id": "b2409f3c-8c2c-5655-9d95-d5b9f6c62958",
+      "status": "approved",
+      "verified": {
+        "quote_on_page": true,
+        "bbox_contains": true,
+        "table_reconciles": true
+      },
+      "reconciliation": {
+        "rows": [
+          "-3892000000",
+          "547000000",
+          "2554000000",
+          "-175000000",
+          "-46000000",
+          "0",
+          "-6755000000",
+          "2210000000",
+          "4253000000",
+          "-108000000"
+        ],
+        "computed_total": "-1412000000",
+        "stated_total": "-1412000000",
+        "tolerance": "0"
+      }
+    }
+  ]
+}

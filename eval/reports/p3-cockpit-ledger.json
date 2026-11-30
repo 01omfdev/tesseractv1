@@ -1,0 +1,32 @@
+{
+  "run_at": "2026-11-24T06:55:07.109100+00:00",
+  "cutoff": "2026-11-21",
+  "materiality": "1",
+  "currency": "USD",
+  "engagement_id": "8a0b1c12-b0b5-53f1-a585-74217bc7d56a",
+  "document_id": "bc452cdc-fbd3-58b5-827e-dbf5c5812e03",
+  "rows_in_ledger": 23,
+  "cited_rows": 10,
+  "cards": 3,
+  "flags": 0,
+  "evidence_ids": [
+    "37f467a8-22e6-54e3-9fb7-9f69967413d5",
+    "47e74928-d1ad-5758-a328-5b5c1f4538ca",
+    "58bfdb53-3327-53d8-818e-7d012f454492",
+    "779a9377-83fb-51f1-ba8e-08aba3a2b1d0",
+    "96fc1b59-15d2-53d5-b5b8-e795193b6a77",
+    "b65f6df4-e033-53d6-ab2b-16ef19c38ef6",
+    "cd2f6e72-a8f4-5983-b5b8-edfc6aaa7e02",
+    "d799632a-fe22-5f3f-961e-3d374381d567",
+    "ded445f0-fdb6-5951-b4c8-cfaf3784cba4",
+    "ea0e0824-b52e-5c15-9bf6-9e20e5e36ae5"
+  ],
+  "parity": {
+    "deck_equal": true,
+    "claims_equal": true,
+    "flags_equal": true,
+    "cards_equal": true,
+    "evidence_ids_equal": true
+  },
+  "result": "passed"
+}

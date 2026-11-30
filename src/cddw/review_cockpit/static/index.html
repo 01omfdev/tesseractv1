@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review cockpit</title>
+<style>
+  :root {
+    --ink: #1d232a;
+    --muted: #66707b;
+    --line: #dfe3e8;
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --critical: #b42318;
+    --warning: #b54708;
+    --ok: #157347;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 14px 20px;
+    background: var(--card);
+    border-bottom: 1px solid var(--line);
+  }
+  h1 { font-size: 17px; margin: 0; }
+  #summary { color: var(--muted); }
+  #audit-link { color: #0563c1; font-size: 12px; }
+  #keys { margin-left: auto; color: var(--muted); font-size: 12px; white-space: nowrap; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: minmax(280px, 34%) 1fr;
+    min-height: 0;
+  }
+  #queue {
+    border-right: 1px solid var(--line);
+    background: var(--card);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  #filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    padding: 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  #filter, #filters select {
+    padding: 7px 9px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font: inherit;
+    min-width: 0;
+  }
+  #filter { grid-column: 1 / -1; }
+  #queue-count { grid-column: 1 / -1; font-size: 12px; opacity: .7; }
+  #list { list-style: none; margin: 0; padding: 0 8px 12px; overflow-y: auto; }
+  #list button {
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 9px 10px;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 10px 1fr auto;
+    gap: 8px;
+  }
+  #list button:hover { background: #f2f4f7; }
+  #list button[aria-current="true"] { border-color: #9aa7b4; background: #eef1f5; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; margin-top: 5px; }
+  .dot.critical { background: var(--critical); }
+  .dot.warning { background: var(--warning); }
+  .dot.ok { background: var(--ok); }
+  .item-body { min-width: 0; }
+  .item-head { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+  .item-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chip {
+    font-size: 11px;
+    padding: 1px 7px;
+    border-radius: 10px;
+    background: #eef1f5;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .chip.critical { background: #fdecea; color: var(--critical); }
+  .chip.warning { background: #fef3e6; color: var(--warning); }
+  .chip.ok { background: #e8f5ee; color: var(--ok); }
+  #card { padding: 22px 26px; overflow-y: auto; }
+  #card h2 { font-size: 16px; margin: 0 0 2px; }
+  .meta { color: var(--muted); font-size: 12px; margin-bottom: 14px; }
+  blockquote {
+    margin: 0 0 16px;
+    padding: 10px 14px;
+    background: var(--card);
+    border-left: 3px solid #9aa7b4;
+    border-radius: 0 6px 6px 0;
+  }
+  .action {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    padding: 10px 12px;
+    border-radius: 7px;
+    margin-bottom: 18px;
+  }
+  .action.approve { background: #e8f5ee; }
+  .action.override { background: #fef3e6; }
+  .action.send_back { background: #fdecea; }
+  .action b { text-transform: uppercase; font-size: 12px; letter-spacing: .04em; }
+  h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 20px 0 8px; }
+  ul.flags { list-style: none; margin: 0; padding: 0; }
+  ul.flags li {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 9px 11px;
+    margin-bottom: 7px;
+  }
+  ul.flags .head { display: flex; gap: 8px; align-items: baseline; }
+  ul.flags .kind { font-weight: 600; }
+  ul.flags .detail { color: var(--muted); margin-top: 3px; }
+  table { border-collapse: collapse; width: 100%; background: var(--card); }
+  th, td { text-align: left; vertical-align: top; padding: 7px 9px; border-bottom: 1px solid var(--line); font-size: 13px; }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .quote { color: var(--muted); font-style: italic; max-width: 260px; }
+  .evidence-button {
+    font: inherit;
+    font-size: 12px;
+    padding: 2px 8px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    background: #fff;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .evidence-button:hover { background: #eef1f5; }
+  .pane-host { margin-top: 12px; }
+  .pane {
+    position: relative;
+    margin-top: 8px;
+    border: 1px solid var(--line);
+    background: #fff;
+  }
+  .pane img { display: block; width: 100%; }
+  .box { position: absolute; }
+  .box.bbox { outline: 2px solid #1d4ed8; background: rgba(29, 78, 216, 0.06); }
+  .box.quote { background: rgba(250, 204, 21, 0.35); outline: 1px solid rgba(180, 120, 0, 0.55); }
+  .legend { color: var(--muted); font-size: 12px; margin: 5px 0 0; }
+  .missing { color: var(--critical); }
+  .none { color: var(--muted); font-style: italic; }
+  footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    background: var(--card);
+    border-top: 1px solid var(--line);
+  }
+  footer label { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+  footer input {
+    padding: 6px 9px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font: inherit;
+    width: 170px;
+  }
+  footer button {
+    font: inherit;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #fff;
+    cursor: pointer;
+  }
+  footer button.approve { border-color: var(--ok); color: var(--ok); }
+  footer button.override { border-color: var(--warning); color: var(--warning); }
+  footer button.send_back { border-color: var(--critical); color: var(--critical); }
+  footer button:disabled { opacity: .45; cursor: default; }
+  #action-status { font-size: 12px; color: var(--muted); }
+  #action-status.bad { color: var(--critical); }
+  dialog {
+    width: min(440px, 92vw);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  dialog::backdrop { background: rgba(20, 25, 30, .35); }
+  dialog h2 { font-size: 15px; margin: 0 0 4px; }
+  dialog p { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+  dialog label {
+    display: block;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  dialog select, dialog input {
+    width: 100%;
+    font: inherit;
+    padding: 6px 9px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+  dialog .row { display: flex; justify-content: flex-end; gap: 8px; }
+  dialog button {
+    font: inherit;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #fff;
+    cursor: pointer;
+  }
+  dialog button.primary { background: var(--warning); border-color: var(--warning); color: #fff; }
+  #override-error { margin: 0 0 8px; min-height: 1em; }
+  @media (max-width: 760px) {
+    main { grid-template-columns: 1fr; }
+    #queue { border-right: 0; border-bottom: 1px solid var(--line); max-height: 40vh; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Review cockpit</h1>
+  <span id="summary">loading…</span>
+  <a id="audit-link" href="/audit">Audit trail</a>
+  <span id="keys">j/k move · a approve · o override · b send back · / search</span>
+</header>
+<main>
+  <section id="queue">
+    <div id="filters">
+      <input id="filter" type="search" placeholder="Filter by section or assertion" aria-label="Filter claims">
+      <select id="filter-kind" aria-label="Filter by flag type">
+        <option value="">Any flag type</option>
+        <option value="unsupported_claim">Unsupported claim</option>
+        <option value="number_without_source">Number without source</option>
+        <option value="math_does_not_reconcile">Maths not reconciled</option>
+        <option value="inconsistent_figures">Inconsistent figures</option>
+        <option value="stale_source">Stale source</option>
+      </select>
+      <select id="filter-section" aria-label="Filter by section">
+        <option value="">Any section</option>
+      </select>
+      <select id="filter-severity" aria-label="Filter by severity">
+        <option value="">Any severity</option>
+        <option value="critical">Critical</option>
+        <option value="warning">Warning</option>
+      </select>
+      <span id="queue-count"></span>
+    </div>
+    <ul id="list"></ul>
+  </section>
+  <article id="card"><p class="none">Select a claim.</p></article>
+</main>
+<footer>
+  <label for="actor">Reviewer</label>
+  <input id="actor" type="text" placeholder="your name, then Enter" autocomplete="off">
+  <button type="button" class="approve" data-action="approve">Approve</button>
+  <button type="button" class="override" data-action="override">Override</button>
+  <button type="button" class="send_back" data-action="send_back">Send back</button>
+  <span id="action-status" role="status"></span>
+</footer>
+<dialog id="override-form">
+  <h2>Override reason</h2>
+  <p>B-C3 fixes the codes; a comment of at least 10 characters is required.</p>
+  <label for="override-reason">Reason code</label>
+  <select id="override-reason">
+    <option value="wrong_extraction">Wrong extraction</option>
+    <option value="wrong_basis">Wrong basis</option>
+    <option value="wrong_period">Wrong period</option>
+    <option value="superseded_source">Superseded source</option>
+    <option value="definition_mismatch">Definition mismatch</option>
+    <option value="other">Other</option>
+  </select>
+  <label for="override-comment">Comment</label>
+  <input id="override-comment" type="text" maxlength="500" placeholder="what is wrong and what you checked">
+  <p id="override-error" class="missing"></p>
+  <div class="row">
+    <button type="button" id="override-cancel">Cancel</button>
+    <button type="button" class="primary" id="override-record">Record override</button>
+  </div>
+</dialog>
+<script>
+const state = { cards: [], selected: null, facets: null, total: 0 };
+
+function el(tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function worst(card) {
+  if (card.flags.some(f => f.severity === "critical")) return "critical";
+  if (card.flags.length) return "warning";
+  return "ok";
+}
+
+function money(value, unit, currency) {
+  return currency ? value + " " + currency : value + " " + unit;
+}
+
+function period(line) {
+  if (line.instant) return line.instant;
+  if (line.period_start && line.period_end) return line.period_start + " – " + line.period_end;
+  return "—";
+}
+
+function source(line) {
+  const short = line.source_doc_id.slice(0, 8);
+  if (line.source_page) return short + " p." + line.source_page;
+  if (line.source_locator) return short + " " + line.source_locator;
+  return short;
+}
+
+function shownCards() {
+  const needle = document.getElementById("filter").value.trim().toLowerCase();
+  return state.cards.filter(card =>
+    !needle ||
+    card.section_id.toLowerCase().includes(needle) ||
+    card.assertion.toLowerCase().includes(needle));
+}
+
+function renderList() {
+  const list = document.getElementById("list");
+  list.replaceChildren();
+  const shown = shownCards();
+  for (const card of shown) {
+    const item = el("li");
+    const button = el("button");
+    button.type = "button";
+    button.setAttribute("aria-current", String(card.claim_id === state.selected));
+    const level = worst(card);
+    button.append(el("span", "dot " + level));
+    const body = el("div", "item-body");
+    body.append(el("div", "item-head", card.section_id + " #" + card.occurrence));
+    body.append(el("div", "item-text", card.assertion));
+    button.append(body);
+    const counts = card.flags.length
+      ? card.flags.length + " flag" + (card.flags.length === 1 ? "" : "s")
+      : "clean";
+    button.append(el("span", "chip " + level, counts));
+    button.addEventListener("click", () => select(card.claim_id));
+    item.append(button);
+    list.append(item);
+  }
+  if (!shown.length) {
+    const item = el("li");
+    item.append(el("p", "none", "No claim matches."));
+    list.append(item);
+  }
+  document.getElementById("queue-count").textContent =
+    shown.length + " of " + state.total + " claims";
+}
+
+function row(label, valueNode) {
+  const tr = el("tr");
+  tr.append(el("th", null, label));
+  const td = el("td");
+  td.append(valueNode);
+  tr.append(td);
+  return tr;
+}
+
+function renderCard() {
+  const host = document.getElementById("card");
+  host.replaceChildren();
+  const card = state.cards.find(item => item.claim_id === state.selected);
+  if (!card) {
+    host.append(el("p", "none", "Select a claim."));
+    return;
+  }
+  host.append(el("h2", null, card.section_id + " #" + card.occurrence));
+  host.append(el("p", "meta", "claim " + card.claim_id +
+    (card.supported ? " · supported" : " · unsupported")));
+  host.append(el("blockquote", null, card.assertion));
+
+  const action = el("div", "action " + card.proposed_action);
+  action.append(el("b", null, card.proposed_action.replace("_", " ")));
+  action.append(el("span", null, card.proposal_reason));
+  host.append(action);
+
+  host.append(el("h3", null, "Flags"));
+  if (!card.flags.length) {
+    host.append(el("p", "none", "No flags."));
+  } else {
+    const flags = el("ul", "flags");
+    for (const flag of card.flags) {
+      const item = el("li");
+      const head = el("div", "head");
+      head.append(el("span", "chip " + flag.severity, flag.severity));
+      head.append(el("span", "kind", flag.kind.replaceAll("_", " ")));
+      if (flag.material) head.append(el("span", "chip", "material"));
+      item.append(head);
+      item.append(el("div", "detail", flag.detail));
+      flags.append(item);
+    }
+    host.append(flags);
+  }
+
+  host.append(el("h3", null, "Evidence"));
+  if (!card.evidence.length) {
+    host.append(el("p", "none", "No linked fact is in the ledger."));
+  } else {
+    const table = el("table");
+    const head = el("tr");
+    for (const name of ["Metric", "Value", "Period", "Status", "Source", "Quote", "Retrieved", "Page"]) {
+      head.append(el("th", null, name));
+    }
+    table.append(head);
+    for (const line of card.evidence) {
+      const tr = el("tr");
+      tr.append(el("td", null, line.metric_id.replaceAll("_", " ")));
+      tr.append(el("td", "num", money(line.value, line.unit, line.currency)));
+      tr.append(el("td", null, period(line)));
+      tr.append(el("td", null, line.status));
+      tr.append(el("td", null, source(line)));
+      const quote = el("td", "quote", line.quote || "—");
+      quote.title = line.quote || "";
+      tr.append(quote);
+      tr.append(el("td", null, line.retrieved_at ? line.retrieved_at.slice(0, 10) : "no manifest"));
+      const cell = el("td");
+      const button = el("button", "evidence-button", "show page");
+      button.type = "button";
+      button.addEventListener("click", () => showEvidence(line.fact_id));
+      cell.append(button);
+      tr.append(cell);
+      table.append(tr);
+    }
+    host.append(table);
+  }
+
+  const paneHost = el("div", "pane-host");
+  paneHost.id = "pane";
+  host.append(paneHost);
+
+  if (card.missing_fact_ids.length) {
+    host.append(el("h3", null, "Missing from the ledger"));
+    const list = el("ul", "missing");
+    for (const id of card.missing_fact_ids) list.append(el("li", null, id));
+    host.append(list);
+  }
+}
+
+function overlay(box, kind) {
+  const node = el("div", "box " + kind);
+  node.style.left = (box.left * 100) + "%";
+  node.style.top = (box.top * 100) + "%";
+  node.style.width = (box.width * 100) + "%";
+  node.style.height = (box.height * 100) + "%";
+  return node;
+}
+
+function renderPane(host, pane) {
+  host.replaceChildren();
+  if (pane.status !== "shown") {
+    host.append(el("p", "none", pane.detail));
+    return;
+  }
+  const frame = el("div", "pane");
+  const image = document.createElement("img");
+  image.src = pane.image_url;
+  image.alt = "Page " + pane.page;
+  frame.append(image);
+  if (pane.bbox) frame.append(overlay(pane.bbox, "bbox"));
+  for (const box of pane.quote_highlights) frame.append(overlay(box, "quote"));
+  host.append(frame);
+  const marks = [
+    pane.quote_verified ? "quote verified" : "quote not verified",
+    pane.bbox_verified ? "bbox verified" : "bbox not verified",
+  ];
+  host.append(el("p", "legend", pane.detail + " · " + marks.join(" · ")));
+}
+
+function actorName() {
+  const input = document.getElementById("actor");
+  return input ? input.value.trim() : "";
+}
+
+function actorHeaders(extra) {
+  const actor = actorName();
+  const headers = Object.assign({}, extra || {});
+  if (actor) headers["X-Actor"] = actor;
+  return headers;
+}
+
+function syncAuditLink() {
+  const link = document.getElementById("audit-link");
+  if (!link) return;
+  const actor = actorName();
+  link.href = actor ? "/audit?actor=" + encodeURIComponent(actor) : "/audit";
+}
+
+async function showEvidence(factId) {
+  const host = document.getElementById("pane");
+  if (!host) return;
+  fetch("/facts/" + factId + "/opened", {
+    method: "POST",
+    headers: actorHeaders()
+  }).catch(() => {});
+  host.replaceChildren(el("p", "none", "loading page…"));
+  try {
+    const response = await fetch("/evidence/" + factId, { headers: actorHeaders() });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const payload = await response.json();
+    renderPane(host, payload.pane);
+  } catch (error) {
+    host.replaceChildren(el("p", "missing", "could not load the page: " + error.message));
+  }
+}
+
+function select(claimId) {
+  state.selected = claimId;
+  setStatus("", false);
+  renderList();
+  renderCard();
+  const current = document.querySelector('#list button[aria-current="true"]');
+  if (current) current.scrollIntoView({ block: "nearest" });
+}
+
+function moveSelection(delta) {
+  const shown = shownCards();
+  if (!shown.length) return;
+  let index = shown.findIndex(card => card.claim_id === state.selected);
+  if (index === -1) index = delta > 0 ? -1 : shown.length;
+  select(shown[Math.min(Math.max(index + delta, 0), shown.length - 1)].claim_id);
+}
+
+function setStatus(text, bad) {
+  const node = document.getElementById("action-status");
+  node.textContent = text;
+  node.classList.toggle("bad", Boolean(bad));
+}
+
+function selectedCard() {
+  return state.cards.find(item => item.claim_id === state.selected);
+}
+
+async function act(kind, extra) {
+  const card = selectedCard();
+  if (!card) {
+    setStatus("select a claim first", true);
+    return false;
+  }
+  const actor = document.getElementById("actor").value.trim();
+  if (!actor) {
+    setStatus("enter the reviewer name first", true);
+    document.getElementById("actor").focus();
+    return false;
+  }
+  setStatus("recording…", false);
+  try {
+    const body = Object.assign({ action: kind, actor: actor }, extra || {});
+    const response = await fetch("/cards/" + card.claim_id + "/actions", {
+      method: "POST",
+      headers: actorHeaders({ "Content-Type": "application/json" }),
+      body: JSON.stringify(body)
+    });
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(payload.error || ("HTTP " + response.status));
+    const at = new Date(payload.action.at).toLocaleTimeString();
+    const reason = payload.action.reason
+      ? " (" + payload.action.reason.replaceAll("_", " ") + ")"
+      : "";
+    setStatus(payload.action.action.replace("_", " ") + " recorded by " + payload.action.actor +
+      " at " + at + reason + " · " + card.section_id + " #" + card.occurrence, false);
+    return true;
+  } catch (error) {
+    setStatus("not recorded: " + error.message, true);
+    return false;
+  }
+}
+
+function openOverride() {
+  if (!selectedCard()) return;
+  if (!document.getElementById("actor").value.trim()) {
+    setStatus("enter the reviewer name first", true);
+    document.getElementById("actor").focus();
+    return;
+  }
+  document.getElementById("override-error").textContent = "";
+  document.getElementById("override-form").showModal();
+  document.getElementById("override-comment").focus();
+}
+
+for (const button of document.querySelectorAll("footer button")) {
+  if (button.dataset.action === "override") {
+    button.addEventListener("click", openOverride);
+  } else {
+    button.addEventListener("click", () => act(button.dataset.action));
+  }
+}
+
+document.getElementById("override-cancel").addEventListener("click", () => {
+  document.getElementById("override-form").close();
+});
+
+document.getElementById("override-record").addEventListener("click", async () => {
+  const comment = document.getElementById("override-comment").value.trim();
+  const error = document.getElementById("override-error");
+  if (comment.length < 10) {
+    error.textContent = "a comment of at least 10 characters is required";
+    return;
+  }
+  const reason = document.getElementById("override-reason").value;
+  const recorded = await act("override", { reason: reason, comment: comment });
+  if (recorded) {
+    document.getElementById("override-form").close();
+    document.getElementById("override-comment").value = "";
+  }
+});
+
+document.getElementById("override-comment").addEventListener("keydown", event => {
+  if (event.key === "Enter") {
+    event.preventDefault();
+    document.getElementById("override-record").click();
+  }
+});
+
+function renderSummary() {
+  if (!state.facets) return;
+  document.getElementById("summary").textContent =
+    state.total + " claims · " + state.facets.severities.critical +
+    " with critical flags · " + state.facets.clean + " clean";
+}
+
+function renderSectionOptions(facets) {
+  const select = document.getElementById("filter-section");
+  const current = select.value;
+  select.replaceChildren(new Option("Any section", ""));
+  for (const [section, count] of Object.entries(facets.sections)) {
+    select.append(new Option(section + " · " + count, section));
+  }
+  select.value = current;
+}
+
+function queueQuery() {
+  const params = new URLSearchParams();
+  const values = [
+    ["kind", document.getElementById("filter-kind").value],
+    ["section", document.getElementById("filter-section").value],
+    ["severity", document.getElementById("filter-severity").value],
+  ];
+  for (const [key, value] of values) if (value) params.set(key, value);
+  return params.toString();
+}
+
+let queueSeq = 0;
+async function refreshQueue() {
+  const seq = ++queueSeq;
+  const query = queueQuery();
+  const response = await fetch("/queue" + (query ? "?" + query : ""), {
+    headers: actorHeaders()
+  });
+  if (!response.ok) {
+    const payload = await response.json().catch(() => ({}));
+    throw new Error(payload.error || ("HTTP " + response.status));
+  }
+  const payload = await response.json();
+  if (seq !== queueSeq) return;
+  const previous = state.selected;
+  state.cards = payload.cards;
+  state.total = payload.total;
+  state.facets = payload.facets;
+  renderSectionOptions(payload.facets);
+  const shown = shownCards();
+  if (!shown.some(card => card.claim_id === previous)) {
+    state.selected = shown.length
+      ? shown[0].claim_id
+      : state.cards.length ? state.cards[0].claim_id : null;
+  }
+  renderSummary();
+  renderList();
+  renderCard();
+}
+
+async function load() {
+  if (!actorName()) {
+    document.getElementById("summary").textContent =
+      "Enter the reviewer name and press Enter to load the queue.";
+    document.getElementById("actor").focus();
+    return;
+  }
+  syncAuditLink();
+  try {
+    await refreshQueue();
+  } catch (error) {
+    document.getElementById("summary").textContent = "could not load cards: " + error.message;
+  }
+}
+
+document.getElementById("actor").addEventListener("input", syncAuditLink);
+document.getElementById("actor").addEventListener("keydown", event => {
+  if (event.key === "Enter") {
+    event.preventDefault();
+    event.stopPropagation();
+    load();
+  }
+});
+
+document.getElementById("filter").addEventListener("input", renderList);
+for (const id of ["filter-kind", "filter-section", "filter-severity"]) {
+  document.getElementById(id).addEventListener("change", () => {
+    refreshQueue().catch(error => {
+      document.getElementById("summary").textContent = "could not filter: " + error.message;
+    });
+  });
+}
+
+function isTyping(target) {
+  if (!target) return false;
+  const tag = target.tagName;
+  return tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA" || target.isContentEditable;
+}
+
+function onKeydown(event) {
+  if (event.repeat || event.ctrlKey || event.metaKey || event.altKey) return;
+  if (document.getElementById("override-form").open) return;
+  if (isTyping(event.target)) {
+    if (event.key === "Escape") {
+      if (event.target.id === "filter") {
+        event.target.value = "";
+        renderList();
+      }
+      event.target.blur();
+      event.preventDefault();
+    } else if (event.key === "Enter") {
+      if (event.target.id === "filter") {
+        const shown = shownCards();
+        if (shown.length) select(shown[0].claim_id);
+      }
+      event.target.blur();
+      event.preventDefault();
+    }
+    return;
+  }
+  if (event.key === "/") {
+    event.preventDefault();
+    const filter = document.getElementById("filter");
+    filter.focus();
+    filter.select();
+    return;
+  }
+  const handlers = {
+    j: () => moveSelection(1),
+    k: () => moveSelection(-1),
+    a: () => act("approve"),
+    o: () => openOverride(),
+    b: () => act("send_back"),
+  };
+  const handler = handlers[event.key];
+  if (handler) {
+    event.preventDefault();
+    handler();
+  }
+}
+
+document.addEventListener("keydown", onKeydown);
+load();
+</script>
+</body>
+</html>

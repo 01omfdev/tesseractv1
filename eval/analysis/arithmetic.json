@@ -1,0 +1,325 @@
+{
+  "suite": "p2-golden-arithmetic",
+  "version": 1,
+  "note": "Synthetic illustrative figures; no client data. Every value is a decimal string, never a float.",
+  "cases": [
+    {
+      "case_id": "revenue_identity_segments",
+      "requirement": "revenue: sum of segments equals total",
+      "operation": "sum",
+      "inputs": {
+        "values": [
+          {"value": "612400000", "unit": "currency", "currency": "USD"},
+          {"value": "387600000", "unit": "currency", "currency": "USD"}
+        ]
+      },
+      "expected": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "gross_profit_identity",
+      "requirement": "gross profit: revenue minus cost of sales",
+      "operation": "difference",
+      "inputs": {
+        "minuend": {"value": "1000000000", "unit": "currency", "currency": "USD"},
+        "subtrahend": {"value": "640000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "360000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "ebit_identity",
+      "requirement": "EBIT: gross profit minus operating expenses",
+      "operation": "difference",
+      "inputs": {
+        "minuend": {"value": "360000000", "unit": "currency", "currency": "USD"},
+        "subtrahend": {"value": "250000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "110000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "ebitda_identity",
+      "requirement": "EBITDA: EBIT plus depreciation and amortisation",
+      "operation": "sum",
+      "inputs": {
+        "values": [
+          {"value": "110000000", "unit": "currency", "currency": "USD"},
+          {"value": "40000000", "unit": "currency", "currency": "USD"}
+        ]
+      },
+      "expected": {"value": "150000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "net_income_identity",
+      "requirement": "net income: pre-tax profit minus tax",
+      "operation": "difference",
+      "inputs": {
+        "minuend": {"value": "110000000", "unit": "currency", "currency": "USD"},
+        "subtrahend": {"value": "30000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "80000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "net_debt_identity",
+      "requirement": "net debt: interest-bearing debt minus cash",
+      "operation": "difference",
+      "inputs": {
+        "minuend": {"value": "420000000", "unit": "currency", "currency": "USD"},
+        "subtrahend": {"value": "90000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "330000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "working_capital_identity",
+      "requirement": "working capital: current assets minus current liabilities",
+      "operation": "difference",
+      "inputs": {
+        "minuend": {"value": "380000000", "unit": "currency", "currency": "USD"},
+        "subtrahend": {"value": "260000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "120000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "capex_cash_flow_and_note_agree",
+      "requirement": "capex: cash-flow and note figures must agree within tolerance",
+      "operation": "within_tolerance",
+      "inputs": {
+        "left": "47500000",
+        "right": "47400000",
+        "tolerance_pct": "1"
+      },
+      "expected": {"passed": true}
+    },
+    {
+      "case_id": "revenue_yoy_growth",
+      "requirement": "revenue growth year on year",
+      "operation": "percent_change",
+      "inputs": {
+        "start": {"value": "800000000", "unit": "currency", "currency": "USD"},
+        "end": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "25", "unit": "percent"}
+    },
+    {
+      "case_id": "ebitda_margin",
+      "requirement": "EBITDA margin: EBITDA over revenue",
+      "operation": "share",
+      "inputs": {
+        "numerator": {"value": "150000000", "unit": "currency", "currency": "USD"},
+        "denominator": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "15", "unit": "percent"}
+    },
+    {
+      "case_id": "net_margin",
+      "requirement": "net margin: net income over revenue",
+      "operation": "share",
+      "inputs": {
+        "numerator": {"value": "80000000", "unit": "currency", "currency": "USD"},
+        "denominator": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "8", "unit": "percent"}
+    },
+    {
+      "case_id": "gross_margin",
+      "requirement": "gross margin: gross profit over revenue",
+      "operation": "share",
+      "inputs": {
+        "numerator": {"value": "360000000", "unit": "currency", "currency": "USD"},
+        "denominator": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "36", "unit": "percent"}
+    },
+    {
+      "case_id": "segment_share_enterprise",
+      "requirement": "segment share: enterprise segment of revenue",
+      "operation": "share",
+      "inputs": {
+        "numerator": {"value": "612400000", "unit": "currency", "currency": "USD"},
+        "denominator": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "61.24", "unit": "percent"}
+    },
+    {
+      "case_id": "segment_share_smb",
+      "requirement": "segment share: small-business segment of revenue",
+      "operation": "share",
+      "inputs": {
+        "numerator": {"value": "387600000", "unit": "currency", "currency": "USD"},
+        "denominator": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "38.76", "unit": "percent"}
+    },
+    {
+      "case_id": "segment_shares_sum_to_one_hundred",
+      "requirement": "segment shares sum to 100 per cent",
+      "operation": "sum",
+      "inputs": {
+        "values": [
+          {"value": "61.24", "unit": "percent"},
+          {"value": "38.76", "unit": "percent"}
+        ]
+      },
+      "expected": {"value": "100", "unit": "percent"}
+    },
+    {
+      "case_id": "market_share",
+      "requirement": "market share: company revenue over market size",
+      "operation": "share",
+      "inputs": {
+        "numerator": {"value": "250000000", "unit": "currency", "currency": "USD"},
+        "denominator": {"value": "1000000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "25", "unit": "percent"}
+    },
+    {
+      "case_id": "sam_top_down",
+      "requirement": "SAM: TAM times the addressable ratio",
+      "operation": "proportion",
+      "inputs": {
+        "base": {"value": "1000000000", "unit": "currency", "currency": "USD"},
+        "ratio": "0.4"
+      },
+      "expected": {"value": "400000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "som_from_sam",
+      "requirement": "SOM: SAM times the obtainable ratio",
+      "operation": "proportion",
+      "inputs": {
+        "base": {"value": "400000000", "unit": "currency", "currency": "USD"},
+        "ratio": "0.25"
+      },
+      "expected": {"value": "100000000", "unit": "currency", "currency": "USD"}
+    },
+    {
+      "case_id": "cagr_ten_per_cent",
+      "requirement": "CAGR: 100 to 133.1 over three years is 10 per cent",
+      "operation": "cagr",
+      "inputs": {
+        "start": {"value": "100", "unit": "currency", "currency": "USD"},
+        "end": {"value": "133.1", "unit": "currency", "currency": "USD"},
+        "periods": "3"
+      },
+      "tolerance": "1E-24",
+      "expected": {"value": "0.1", "unit": "ratio"}
+    },
+    {
+      "case_id": "cagr_flat_series",
+      "requirement": "CAGR: a flat series has exactly zero growth",
+      "operation": "cagr",
+      "inputs": {
+        "start": {"value": "500", "unit": "currency", "currency": "USD"},
+        "end": {"value": "500", "unit": "currency", "currency": "USD"},
+        "periods": "4"
+      },
+      "expected": {"value": "0", "unit": "ratio"}
+    },
+    {
+      "case_id": "cagr_decline",
+      "requirement": "CAGR: 200 to 100 over one period is minus 50 per cent",
+      "operation": "cagr",
+      "inputs": {
+        "start": {"value": "200", "unit": "currency", "currency": "USD"},
+        "end": {"value": "100", "unit": "currency", "currency": "USD"},
+        "periods": "1"
+      },
+      "tolerance": "1E-24",
+      "expected": {"value": "-0.5", "unit": "ratio"}
+    },
+    {
+      "case_id": "revenue_decline_percent",
+      "requirement": "revenue decline year on year",
+      "operation": "percent_change",
+      "inputs": {
+        "start": {"value": "200000000", "unit": "currency", "currency": "USD"},
+        "end": {"value": "150000000", "unit": "currency", "currency": "USD"}
+      },
+      "expected": {"value": "-25", "unit": "percent"}
+    },
+    {
+      "case_id": "tolerance_inclusive_boundary",
+      "requirement": "tolerance: a difference exactly at the band passes",
+      "operation": "within_tolerance",
+      "inputs": {
+        "left": "1000000",
+        "right": "1050000",
+        "tolerance_pct": "5"
+      },
+      "expected": {"passed": true}
+    },
+    {
+      "case_id": "tolerance_beyond_boundary",
+      "requirement": "tolerance: a difference past the band fails",
+      "operation": "within_tolerance",
+      "inputs": {
+        "left": "1000000",
+        "right": "1060000",
+        "tolerance_pct": "5"
+      },
+      "expected": {"passed": false}
+    },
+    {
+      "case_id": "tolerance_zero_identity",
+      "requirement": "tolerance: an identity is exact",
+      "operation": "within_tolerance",
+      "inputs": {
+        "left": "360000000",
+        "right": "360000000",
+        "tolerance_pct": "0"
+      },
+      "expected": {"passed": true}
+    },
+    {
+      "case_id": "headcount_segments_sum",
+      "requirement": "headcount: the two sites sum to group headcount",
+      "operation": "sum",
+      "inputs": {
+        "values": [
+          {"value": "1200", "unit": "count"},
+          {"value": "800", "unit": "count"}
+        ]
+      },
+      "expected": {"value": "2000", "unit": "count"}
+    },
+    {
+      "case_id": "headcount_change",
+      "requirement": "headcount change: closing minus opening",
+      "operation": "difference",
+      "inputs": {
+        "minuend": {"value": "2100", "unit": "count"},
+        "subtrahend": {"value": "2000", "unit": "count"}
+      },
+      "expected": {"value": "100", "unit": "count"}
+    },
+    {
+      "case_id": "headcount_growth",
+      "requirement": "headcount growth year on year",
+      "operation": "percent_change",
+      "inputs": {
+        "start": {"value": "2000", "unit": "count"},
+        "end": {"value": "2100", "unit": "count"}
+      },
+      "expected": {"value": "5", "unit": "percent"}
+    },
+    {
+      "case_id": "churn_share",
+      "requirement": "churn: customers lost over the cohort",
+      "operation": "share",
+      "inputs": {
+        "numerator": {"value": "90", "unit": "count"},
+        "denominator": {"value": "1200", "unit": "count"}
+      },
+      "expected": {"value": "7.5", "unit": "percent"}
+    },
+    {
+      "case_id": "market_size_estimate_band",
+      "requirement": "market size: an estimate within the 30 per cent band passes",
+      "operation": "within_tolerance",
+      "inputs": {
+        "left": "1200000000",
+        "right": "1000000000",
+        "tolerance_pct": "30"
+      },
+      "expected": {"passed": true}
+    }
+  ]
+}
