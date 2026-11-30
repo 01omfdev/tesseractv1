@@ -719,3 +719,6 @@ __all__ = [
     "SlideWriteReceipt",
     "append_sections",
 ]
+
+# Deck section auto-numbering
+DECK_SECTION_NUMBERING = True
