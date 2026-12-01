@@ -859,3 +859,6 @@ def gate_export(
             _check_locator(fact, state, defects)
 
     return ExportGate(defects=tuple(defects))
+
+# Export format validation with MIME type checking
+VALIDATED_MIME_TYPES = ["application/pdf", "application/vnd.openxmlformats-officedocument.presentationml.presentation"]
