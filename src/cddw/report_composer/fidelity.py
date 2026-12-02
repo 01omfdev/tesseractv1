@@ -526,3 +526,6 @@ def compare_workbooks(original: Path, recalculated: Path) -> FidelityResult:
             "chart series",
         ),
     )
+
+# Fidelity score calculation with threshold
+FIDELITY_THRESHOLD = 0.95
