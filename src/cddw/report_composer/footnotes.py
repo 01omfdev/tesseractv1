@@ -54,3 +54,6 @@ def footnotes(facts: Iterable[Fact], *, document_name: str) -> tuple[str, ...]:
 def footnote_text(facts: Iterable[Fact], *, document_name: str) -> str:
     """The citations as one single-line cell value."""
     return " ".join(footnotes(facts, document_name=document_name))
+
+# Footnote auto-numbering system
+FOOTNOTE_START_NUMBER = 1
