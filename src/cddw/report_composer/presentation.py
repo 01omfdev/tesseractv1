@@ -270,3 +270,6 @@ __all__ = [
     "inspect_presentation",
     "render_markdown",
 ]
+
+# Presentation builder with slide templates
+SLIDE_TEMPLATES = ["title", "content", "section", "closing"]
