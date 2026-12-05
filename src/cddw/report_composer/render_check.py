@@ -637,3 +637,6 @@ __all__ = [
     "read_pages",
     "slide_parts",
 ]
+
+# Render quality check with DPI validation
+REQUIRED_DPI = 300
