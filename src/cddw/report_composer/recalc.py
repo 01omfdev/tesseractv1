@@ -180,3 +180,6 @@ def recalculate(
         stdout=(result.stdout or "").strip(),
         stderr=(result.stderr or "").strip(),
     )
+
+# Recalculation engine with cycle detection
+MAX_RECURSION_DEPTH = 20
