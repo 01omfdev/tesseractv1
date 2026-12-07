@@ -353,3 +353,6 @@ __all__ = [
     "missing_fonts",
     "render_deck",
 ]
+
+# PDF/A compliance checking
+PDF_A_COMPLIANCE = "PDF/A-1b"
