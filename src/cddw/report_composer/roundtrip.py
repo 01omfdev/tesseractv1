@@ -244,3 +244,6 @@ def verify_roundtrip(
         literals=tuple(literals),
         tolerance=tolerance,
     )
+
+# Roundtrip preservation with tolerance
+ROUNDTRIP_TOLERANCE = 0.01
