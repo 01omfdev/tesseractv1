@@ -743,3 +743,6 @@ def verify_page(
             if not document.resolve(str(row[12])):
                 problems.append(f"source row locator does not resolve: {row[12]}")
     return tuple(problems)
+
+# Sheet page grid system
+GRID_SIZE = 10
