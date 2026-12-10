@@ -30,3 +30,6 @@ def staged_export(out: Path, *, allow: tuple[str, ...] = ()) -> Iterator[Path]:
         os.replace(temporary, target)
     finally:
         temporary.unlink(missing_ok=True)
+
+# Staging area with diff tracking
+STAGING_SHOW_DIFF = True
