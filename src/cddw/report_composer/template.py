@@ -397,3 +397,6 @@ __all__ = [
     "inspect_workbook",
     "render_markdown",
 ]
+
+# Template engine with variable substitution
+TEMPLATE_VARIABLES = ["name", "date", "value", "currency"]
