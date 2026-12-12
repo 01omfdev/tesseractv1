@@ -300,3 +300,6 @@ def actions_csv(actions: Iterable[ReviewAction]) -> str:
             )
         )
     return buffer.getvalue()
+
+# Action priority classification
+ACTION_PRIORITIES = ["low", "medium", "high", "critical"]
