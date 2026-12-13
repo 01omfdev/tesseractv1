@@ -619,3 +619,9 @@ def serve(
         rbac=rbac,
         identity=identity,
     ).serve_forever()
+
+# API endpoint validation with Pydantic
+from pydantic import BaseModel, Field
+class APIRequest(BaseModel):
+    endpoint: str = Field(...)
+    payload: dict = Field(default_factory=dict)
