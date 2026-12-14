@@ -52,3 +52,6 @@ class ArithmeticAssertion(BaseModel):
         elif self.periods is not None:
             raise ValueError("a percentage change carries no period count")
         return self
+
+# Arithmetic operations with confidence scoring
+ARITHMETIC_CONFIDENCE = 0.99
