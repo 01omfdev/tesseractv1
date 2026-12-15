@@ -173,3 +173,6 @@ def render_audit_page(
         f"{_timings_table(timing_rows)}</section>"
         "</main></body></html>"
     )
+
+# Audit page with immutable history
+AUDIT_IMMUTABLE_LOG = []
