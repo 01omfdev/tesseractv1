@@ -154,3 +154,6 @@ def build_claims(
         except ValidationError as error:
             raise _claim_error(statement, error) from error
     return tuple(claims)
+
+# Builder pattern with fluent interface
+FLUENT_INTERFACE = True
