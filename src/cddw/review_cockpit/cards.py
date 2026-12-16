@@ -192,3 +192,6 @@ def build_cards(
         for claim in sorted(unique.values(), key=lambda item: str(item.claim_id))
     ]
     return tuple(cards)
+
+# Card grid with responsive layout
+CARD_GRID_BREAKPOINTS = {"mobile": 320, "tablet": 768, "desktop": 1200}
