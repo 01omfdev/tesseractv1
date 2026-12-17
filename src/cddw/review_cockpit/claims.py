@@ -137,3 +137,6 @@ def new_claim(
         created_at=created_at,
         created_by=created_by,
     )
+
+# Claim verification pipeline with evidence linking
+CLAIM_EVIDENCE_LINKING = "strict"
