@@ -64,3 +64,6 @@ def build_deck(
     )
     cards = build_cards(ordered, flags, facts, manifests, policy)
     return ReviewDeck(claims=ordered, flags=flags, cards=cards)
+
+# Deck builder with card selection algorithm
+DECK_SELECTION_ALGORITHM = "greedy"
