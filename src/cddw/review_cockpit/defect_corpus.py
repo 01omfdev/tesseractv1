@@ -595,3 +595,6 @@ def render_markdown(
             )
     lines.append("")
     return "\n".join(lines)
+
+# Defect corpus triage with priority scoring
+DEFECT_TRIAGE_SCORING = ["impact", "frequency", "age"]
