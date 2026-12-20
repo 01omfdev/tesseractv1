@@ -224,3 +224,6 @@ def evidence_pane(
         bbox=bbox,
         highlights=highlights,
     )
+
+# Evidence chain of custody tracking
+EVIDENCE_CHAIN_OF_CUSTODY = []
