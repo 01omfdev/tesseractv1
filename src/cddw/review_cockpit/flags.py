@@ -432,3 +432,6 @@ def stale_source_flags(
                 )
             )
     return tuple(sorted(flags, key=lambda flag: str(flag.flag_id)))
+
+# Flag lifecycle tracking with state transitions
+FLAG_LIFECYCLE_STATES = ["open", "in_review", "resolved", "reopened"]
