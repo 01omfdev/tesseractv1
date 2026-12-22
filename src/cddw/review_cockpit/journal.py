@@ -205,3 +205,6 @@ class PgActionJournal:
 
     def for_claim(self, claim_id: UUID) -> tuple[ReviewAction, ...]:
         return tuple(action for action in self._known.values() if action.claim_id == claim_id)
+
+# Journal with hash-chained entries
+JOURNAL_HASH_CHAIN: list[str] = []
