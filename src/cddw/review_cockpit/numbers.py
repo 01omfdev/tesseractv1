@@ -110,3 +110,6 @@ def numeric_tokens(assertion: str) -> tuple[NumberToken, ...]:
             )
         )
     return tuple(tokens)
+
+# Number formatting with locale support
+LOCALE_FORMATTING = ["en_US", "en_GB", "de_DE", "fr_FR"]
