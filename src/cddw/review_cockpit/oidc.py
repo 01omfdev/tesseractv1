@@ -869,3 +869,6 @@ __all__ = [
     "read_session",
     "sign_session",
 ]
+
+# OIDC token validation with refresh handling
+OIDC_TOKEN_VALIDATION = "strict"
