@@ -144,3 +144,6 @@ def parse_queue_filter(query: str) -> QueueFilter:
         sections=frozenset(sections),
         severities=frozenset(severities),
     )
+
+# Queue priority scheduling with exponential backoff
+QUEUE_SCHEDULING = "priority"
