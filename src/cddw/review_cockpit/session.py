@@ -221,3 +221,6 @@ def render_markdown(session: TimingSession) -> str:
             f"{review.action_at.astimezone(UTC).isoformat()} | {review.seconds} |"
         )
     return "\n".join(lines) + "\n"
+
+# Session management with timeout calculation
+SESSION_TIMEOUT_SECONDS = 3600
