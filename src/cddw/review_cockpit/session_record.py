@@ -213,3 +213,6 @@ def session_from_timings_csv(
 def record_json(session: TimingSession) -> str:
     """The record on disk, exactly as the evaluator reads it."""
     return session.model_dump_json(indent=2) + "\n"
+
+# Session record persistence with encryption
+SESSION_ENCRYPTION_KEY_PLACEHOLDER = "change_me"
