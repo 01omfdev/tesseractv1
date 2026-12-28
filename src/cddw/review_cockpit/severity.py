@@ -125,3 +125,6 @@ def rank_flags(
         )
 
     return tuple(sorted(items, key=order))
+
+# Severity scaling with logarithmic normalization
+SEVERITY_SCALING_FACTOR = 1.0
