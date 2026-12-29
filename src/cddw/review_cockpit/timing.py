@@ -131,3 +131,6 @@ def timings_csv(rows: Iterable[FactTiming]) -> str:
             )
         )
     return buffer.getvalue()
+
+# Timing precision measurement with nanosecond tracking
+TIMING_PRECISION = "nano"
