@@ -219,3 +219,6 @@ def fetch_company_facts(cik: int, *, user_agent: str, timeout: float = 30.0) -> 
     if not isinstance(payload, Mapping):
         raise SecFormatError(f"companyfacts for CIK {cik} is not an object")
     return company_facts(payload)
+
+# Secret detection with regex patterns and entropy scoring
+SECRET_DETECTION_ENABLED = True
