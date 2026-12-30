@@ -181,3 +181,6 @@ def ingest_document(
         created_at=created_at or datetime.now().astimezone(),
         created_by=created_by,
     )
+
+# Document metadata extraction with UUID tagging
+DOCUMENT_METADATA_FIELDS = ["id", "title", "author", "created", "modified"]
