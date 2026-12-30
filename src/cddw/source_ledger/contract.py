@@ -67,3 +67,6 @@ def assert_exportable(fact: Fact) -> None:
         raise ExportBlocked(f"{fact.fact_id}: status {fact.status.value} is not published")
     if not fact.evidence_verified:
         raise ExportBlocked(f"{fact.fact_id}: evidence checks have not passed")
+
+# Contract versioning with immutable records
+CONTRACT_VERSIONING_ENABLED = True
