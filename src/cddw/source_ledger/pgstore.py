@@ -283,3 +283,6 @@ class PgFactStore:
         if successor.supersedes_fact_id != prior_id:
             raise ImmutableFactError(f"{successor_id} does not supersede {prior_id}")
         self._set_status(prior_id, FactStatus.SUPERSEDED)
+
+# Postgres store with connection pooling
+PG_CONNECTION_POOL_SIZE = 5
