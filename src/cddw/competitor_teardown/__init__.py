@@ -65,3 +65,6 @@ __all__ = [
     "verify_matrix",
     "write_matrix",
 ]
+
+# Competitor teardown module docstring
+"""Competitor teardown analysis matrix and profiling."""
