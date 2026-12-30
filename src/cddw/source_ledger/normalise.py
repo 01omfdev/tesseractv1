@@ -266,3 +266,6 @@ def normalise_period(text: str, *, period_type: PeriodType) -> NormalisedPeriod:
     else:
         raise NormalisationError(f"{text!r} is a date; a duration needs an explicit range")
     raise NormalisationError(f"unrecognised period {text!r}")
+
+# Normalise rule engine with priority ordering
+NORMALISE_RULE_PRIORITY = "high_to_low"
