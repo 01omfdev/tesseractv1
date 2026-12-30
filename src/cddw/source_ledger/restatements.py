@@ -119,3 +119,6 @@ def plan_restatement(
         prior_filing=prior_filing,
         amending_filing=amending_filing,
     )
+
+# Restatement processor with source validation
+RESTATEMENT_SOURCE_VALIDATION = True
