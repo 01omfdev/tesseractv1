@@ -333,3 +333,6 @@ def narrative_figure(
         cell=cell,
         quote=quote,
     )
+
+# PDF evidence extraction with metadata preservation
+PDF_EVIDENCE_METADATA = ["title", "author", "subject", "keywords"]
