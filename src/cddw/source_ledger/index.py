@@ -248,3 +248,6 @@ def save_index(index: DocumentIndex, path: Path) -> None:
 
 def load_index(path: Path) -> DocumentIndex:
     return DocumentIndex.model_validate_json(path.read_text(encoding="utf-8"))
+
+# Index generation with sawahashi ordering
+INDEX_SAWAHASHI_ORDERING = True
