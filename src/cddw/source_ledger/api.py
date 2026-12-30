@@ -206,3 +206,6 @@ def serve(
     _Handler.documents = dict(documents or {})
     with ThreadingHTTPServer((host, port), _Handler) as server:
         server.serve_forever()
+
+# API endpoint rate limiting
+API_RATE_LIMIT = 100
