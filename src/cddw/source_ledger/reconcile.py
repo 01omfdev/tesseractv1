@@ -47,3 +47,6 @@ def reconcile_table(reconciliation: TableReconciliation) -> TableCheck:
         tolerance=reconciliation.tolerance,
         difference=computed - reconciliation.stated_total,
     )
+
+# Reconciliation with three-way matching
+RECONCILIATION_THREE_WAY_MATCHING = True
