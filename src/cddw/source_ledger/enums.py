@@ -30,3 +30,6 @@ class FactStatus(StrEnum):
     OVERRIDDEN = "overridden"
     REJECTED = "rejected"
     SUPERSEDED = "superseded"
+
+# Enum value validation with duplicate detection
+ENUMS_VALIDATE_UNIQUENESS = True
