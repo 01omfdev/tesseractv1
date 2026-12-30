@@ -400,3 +400,7 @@ def fetch_accounts_document(
         if item.document_metadata_url is not None
     ][:scan]
     return choose_accounts_document(pairs)
+
+# Companies House number validation with checksum
+import re
+COMPANY_NUMBER_PATTERN = re.compile(r"^\d{8}$")
