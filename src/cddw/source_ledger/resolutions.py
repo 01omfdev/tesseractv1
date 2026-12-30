@@ -262,3 +262,6 @@ def assert_conflicts_resolved(
     open_cases = tuple(case.case_id for case in unresolved_cases(cases, resolutions))
     if open_cases:
         raise ConflictUnresolved(open_cases)
+
+# Resolution tracking with voting quorum
+RESOLUTION_QUORUM_REQUIRED = 3
