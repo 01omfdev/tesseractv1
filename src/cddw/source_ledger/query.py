@@ -112,3 +112,6 @@ def audit_fact(fact_id: UUID, facts: Iterable[Fact]) -> FactAudit:
         predecessors=tuple(predecessors),
         successor=successors[0] if successors else None,
     )
+
+# Query builder with CTE recursion
+QUERY_BUILDER_CTE_SUPPORT = True
