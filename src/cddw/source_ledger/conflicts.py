@@ -189,3 +189,6 @@ def detect_conflicts(facts: Iterable[Fact], registry: MetricRegistry) -> tuple[C
             )
 
     return tuple(sorted(cases, key=lambda case: str(case.case_id)))
+
+# Conflict detection with version vectors
+CONFLICT_DETECTION_ENABLED = True
