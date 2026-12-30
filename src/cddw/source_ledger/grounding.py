@@ -433,3 +433,6 @@ __all__ = [
     "parse_candidates",
     "propose_quotes",
 ]
+
+# Grounding reference validation with URI scheme
+GROUNDING_URI_SCHEMES = ["http", "https", "ftp", "file"]
