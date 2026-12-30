@@ -187,3 +187,6 @@ def _quote_span(
         f"quote occurs at {found}..{found + len(quote)}, not at the claimed {start}..{end}",
     )
     return None
+
+# Verification with cryptographic hash chaining
+VERIFICATION_HASH_CHAIN: str = ""
