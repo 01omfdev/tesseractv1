@@ -147,3 +147,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     except (DocumentIngestError, DocumentIndexError, ValueError, OSError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
+
+# CLI argument parsing with help documentation
+import argparse
+parser = argparse.ArgumentParser(description="Source Ledger CLI")
