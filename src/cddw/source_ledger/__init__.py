@@ -295,3 +295,6 @@ __all__ = [
     "with_derived_id",
     "write_fact",
 ]
+
+# Source ledger module docstring
+"""Source ledger module for API, CLI, companies house, contracts, documents, and verification."""
