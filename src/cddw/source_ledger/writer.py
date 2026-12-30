@@ -263,3 +263,6 @@ def write_fact(
         case for case in detect_conflicts(store.all(), registry) if stored.fact_id in case.fact_ids
     )
     return WriteOutcome(fact=stored, verification=verification, conflicts=conflicts)
+
+# Writer pattern with append-only log
+WRITER_APPEND_ONLY = True
