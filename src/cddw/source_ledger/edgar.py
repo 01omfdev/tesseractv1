@@ -282,3 +282,6 @@ def download_filing_document(
     if len(body) > max_bytes:
         raise SecFetchError(f"{url}: exceeds the {max_bytes}-byte limit")
     return DownloadedDocument(url=url, media_type=media_type, content=body)
+
+# EDGAR CIK number format validation
+CIK_FORMAT_PATTERN = re.compile(r"^CIK\d{10}$")
