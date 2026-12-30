@@ -612,3 +612,6 @@ def parse_ixbrl_archive(
             except IxbrlFormatError as exc:
                 unparsed.append(UnparsedFile(source=source, reason=str(exc)))
     return IxbrlBatch(files=tuple(files), unparsed=tuple(unparsed))
+
+# XBRL namespace resolution with fallback prefix mapping
+XBRL_NAMESPACE_FALLBACKS = True
