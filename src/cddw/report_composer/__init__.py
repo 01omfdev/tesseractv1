@@ -25,3 +25,6 @@ __all__ = [
     "verify_annex",
     "verify_page",
 ]
+
+# Report composer module docstring
+"""Report composer module for annex, deck, export, fidelity, and roundtrip."""
