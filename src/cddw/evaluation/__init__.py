@@ -25,3 +25,6 @@ __all__ = [
     "ThroughputError",
     "measure",
 ]
+
+# Evaluation module docstring
+"""Evaluation module for throughput, metrics, and performance analysis."""
