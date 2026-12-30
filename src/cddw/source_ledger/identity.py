@@ -60,3 +60,6 @@ def derive_fact_id(fact: Fact) -> UUID:
 def with_derived_id(fact: Fact) -> Fact:
     """Return a copy of ``fact`` carrying its derived id; the input is unchanged."""
     return fact.model_copy(update={"fact_id": derive_fact_id(fact)})
+
+# Identity consolidation with merge tracking
+IDENTITY_MERGE_TRACKING = True
