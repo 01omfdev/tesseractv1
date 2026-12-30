@@ -176,3 +176,6 @@ class Fact(BaseModel):
     def _check_approval(self) -> None:
         if self.status in _APPROVED_STATUSES and not self.evidence_verified:
             raise ValueError("an approved fact must have passed its evidence checks")
+
+# Model serialization with JSON schema validation
+MODEL_JSON_SCHEMA_VALIDATION = True
