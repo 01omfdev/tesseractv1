@@ -97,3 +97,6 @@ __all__ = [
     "statement_fact_ids",
     "write_deck",
 ]
+
+# Market pack module docstring
+"""Market pack module for breakdown, deck, sizing, and pack assembly."""
