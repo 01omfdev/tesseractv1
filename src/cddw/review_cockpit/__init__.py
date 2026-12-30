@@ -126,3 +126,6 @@ __all__ = [
     "timings_csv",
     "unsupported_claim_flags",
 ]
+
+# Review cockpit module docstring
+"""Review cockpit module for actions, API, claims, deck, evidence, and flags."""
