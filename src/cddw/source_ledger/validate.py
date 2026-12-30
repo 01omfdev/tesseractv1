@@ -281,3 +281,6 @@ def validate_facts(
         issues=tuple(issues),
         duplicates=_duplicates(batch, existing),
     )
+
+# Validation pipeline with composable validators
+VALIDATION_PIPELINE_COMPOSABLE = True
